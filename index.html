@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Triathlon M · Sausset 2027</title>
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Tri M Coach" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div>
+        <div class="eyebrow" id="raceEyebrow">Triathlon M · Sausset-les-Pins</div>
+        <h1 id="blockTitle">Chargement…</h1>
+      </div>
+      <div class="header-badges">
+        <span class="chip chip-dark" id="countdownBadge">J-—</span>
+        <span class="chip chip-soft" id="ftpBadge">FTP — W</span>
+      </div>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-meta">
+        <span id="progressLabel">0 / 0 séances réalisées</span>
+        <span id="movedCountLabel"></span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill" style="width:0%"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- VUE 1 : PLANNING COMPLET -->
+    <section id="view-plan" class="view active" aria-label="Planning complet">
+      <div class="filters-bar" id="disciplineFilters" role="tablist">
+        <button class="filter-btn active" data-filter="all">Tout</button>
+        <button class="filter-btn" data-filter="indoor_bike">Vélo HT</button>
+        <button class="filter-btn" data-filter="run">CAP</button>
+        <button class="filter-btn" data-filter="open_water_swim">Mer</button>
+        <button class="filter-btn" data-filter="strength">Renfo</button>
+      </div>
+      <div id="weeksContainer"></div>
+    </section>
+
+    <!-- VUE 3 : RÉGLAGES & SYNCHRO -->
+    <section id="view-settings" class="view" aria-label="Réglages">
+      <div class="settings-card">
+        <h2>Calibrage Vélo (FTP)</h2>
+        <p class="muted">Modifiez votre FTP après votre test rampe : tous les watts des séances MyWhoosh se recalculent immédiatement.</p>
+        <div class="form-row">
+          <label for="ftpInput">FTP de référence (Watts)</label>
+          <div class="ftp-control">
+            <input id="ftpInput" type="number" min="80" max="450" step="1" />
+            <button id="saveFtpBtn" class="btn btn-primary">Appliquer</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="settings-card">
+        <h2>Déplacements &amp; Sauvegarde</h2>
+        <p class="muted">Vos déplacements de dates, séances cochées et notes de ressenti sont enregistrés localement sur cet appareil.</p>
+        <div class="actions-col">
+          <button id="copyChangesBtn" class="btn btn-secondary">Copier le résumé des déplacements</button>
+          <button id="exportJsonBtn" class="btn btn-secondary">Exporter mes modifications (.json)</button>
+          <button id="resetAllBtn" class="btn btn-danger-soft">Réinitialiser les dates d'origine</button>
+        </div>
+        <div id="settingsToast" class="toast" role="status" aria-live="polite"></div>
+      </div>
+
+      <div class="settings-card">
+        <h2>Installer sur iPhone (écran d'accueil)</h2>
+        <ol class="install-steps">
+          <li>Ouvrez cette page dans <strong>Safari</strong> sur votre iPhone.</li>
+          <li>Appuyez sur le bouton <strong>Partager</strong> (carré avec flèche vers le haut).</li>
+          <li>Choisissez <strong>« Sur l'écran d'accueil »</strong> puis <strong>Ajouter</strong>.</li>
+        </ol>
+      </div>
+
+      <div class="settings-card">
+        <h2>Rappels de sécurité intégrés</h2>
+        <ul class="safety-list">
+          <li><strong>Anti-conflit ERG :</strong> vélo HT uniquement sur MyWhoosh (jamais Garmin).</li>
+          <li><strong>CAP 100 % allure :</strong> allures arrondies à <code>:00</code>/<code>:05</code> avec marge <code>±10 s/km</code>, zéro zone FC.</li>
+          <li><strong>Protection névrome :</strong> alerte automatique si vous placez 2 séances CAP deux jours de suite.</li>
+          <li><strong>Natation Mer CNM :</strong> combi 5 mm + cagoule, sans gants, <strong>100 % sans palmes</strong>.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- BARRE DE NAVIGATION BASSE (iPhone) -->
+  <nav class="tabbar" aria-label="Navigation principale">
+    <button class="tab-btn active" data-tab="plan">
+      <span class="tab-icon">▦</span>
+      <span>Planning</span>
+    </button>
+    <button class="tab-btn" data-tab="settings">
+      <span class="tab-icon">⚙</span>
+      <span>Réglages</span>
+    </button>
+  </nav>
+
+  <!-- FEUILLE DÉTAIL & DÉPLACEMENT D'UNE SÉANCE (BOTTOM SHEET iOS) -->
+  <div id="modalBackdrop" class="modal-backdrop hidden" aria-hidden="true">
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+      <div class="sheet-handle"></div>
+      <div class="sheet-top">
+        <span id="sheetBadge" class="badge"></span>
+        <button id="closeSheetBtn" class="icon-close" aria-label="Fermer">✕</button>
+      </div>
+      <h2 id="sheetTitle" class="sheet-title"></h2>
+      <div id="sheetMeta" class="sheet-meta"></div>
+
+      <div id="sheetChart" class="chart-box"></div>
+      <p id="sheetDesc" class="sheet-desc"></p>
+
+      <div class="sheet-section">
+        <h3>Détail des étapes</h3>
+        <ul id="sheetSteps" class="steps-list"></ul>
+      </div>
+
+      <div id="sheetMedia" class="sheet-section hidden"></div>
+
+      <div class="sheet-section">
+        <h3>Déplacer cette séance</h3>
+        <div class="move-controls">
+          <button id="movePrevBtn" class="btn btn-secondary">← -1 jour</button>
+          <input id="moveDateInput" type="date" class="date-input" />
+          <button id="moveNextBtn" class="btn btn-secondary">+1 jour →</button>
+        </div>
+        <div class="reason-pills" id="reasonPills">
+          <button type="button" class="reason-pill" data-reason="Météo / Mistral">Météo / Mistral</button>
+          <button type="button" class="reason-pill" data-reason="Fatigue / Pied">Fatigue / Pied</button>
+          <button type="button" class="reason-pill" data-reason="Planning travail">Planning travail</button>
+        </div>
+        <div id="moveWarning" class="inline-alert hidden"></div>
+        <button id="restoreDateBtn" class="link-btn hidden">Remettre à la date d'origine</button>
+      </div>
+
+      <div class="sheet-section">
+        <h3>Suivi &amp; ressenti</h3>
+        <label class="done-toggle">
+          <input type="checkbox" id="doneCheckbox" />
+          <span>Marquer cette séance comme réalisée</span>
+        </label>
+        <textarea id="noteInput" rows="3" placeholder="Ex. Pied RAS, eau 13°C, dernier palier 195 W…"></textarea>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "Triathlon M — Sausset 2027",
+  "short_name": "Tri M Coach",
+  "description": "Planning interactif Triathlon M Sausset-les-Pins (Vélo HT, CAP, Mer CNM, Renfo).",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

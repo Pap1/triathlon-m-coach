@@ -1,0 +1,2438 @@
+{
+  "block_name": "Bloc 1 — Reprise structurée & Force Côte Bleue (S52 à S03)",
+  "race_target": "Triathlon M — Sausset-les-Pins (2027-05-08)",
+  "race_date": "2027-05-08",
+  "default_ftp_w": 165,
+  "pace_tolerance_sec": 10,
+  "generated_at": "2026-12-21",
+  "sea_weather": {
+    "updated_at": "2026-12-20 20:06",
+    "spot": "CNM — Pointe du Rocher (Nord Catalans, Marseille)",
+    "lat": 43.29141,
+    "lon": 5.353784,
+    "limit_cm": 50,
+    "days": [
+      {
+        "date": "2026-12-20",
+        "day_label": "Dim 20/12",
+        "status": "RED",
+        "badge": "🔴 TROP AGITÉ (> 50 cm)",
+        "wave_min_cm": 148,
+        "wave_max_cm": 162,
+        "best_hour": "10h00",
+        "best_wave_cm": 148,
+        "best_wind_kmh": 5,
+        "best_gust_kmh": 8,
+        "best_wind_dir": "NE",
+        "max_wind_kmh": 31,
+        "max_gust_kmh": 56,
+        "sea_temp_c": 15.4,
+        "air_temp_max_c": 13.6,
+        "planned_swim": null
+      },
+      {
+        "date": "2026-12-21",
+        "day_label": "Lun 21/12",
+        "status": "RED",
+        "badge": "🔴 TROP AGITÉ (> 50 cm)",
+        "wave_min_cm": 140,
+        "wave_max_cm": 158,
+        "best_hour": "18h00",
+        "best_wave_cm": 140,
+        "best_wind_kmh": 17,
+        "best_gust_kmh": 40,
+        "best_wind_dir": "NO",
+        "max_wind_kmh": 30,
+        "max_gust_kmh": 54,
+        "sea_temp_c": 15.3,
+        "air_temp_max_c": 12.3,
+        "planned_swim": null
+      },
+      {
+        "date": "2026-12-22",
+        "day_label": "Mar 22/12",
+        "status": "RED",
+        "badge": "🔴 TROP AGITÉ (> 50 cm)",
+        "wave_min_cm": 78,
+        "wave_max_cm": 102,
+        "best_hour": "07h00",
+        "best_wave_cm": 78,
+        "best_wind_kmh": 6,
+        "best_gust_kmh": 29,
+        "best_wind_dir": "ESE",
+        "max_wind_kmh": 21,
+        "max_gust_kmh": 41,
+        "sea_temp_c": 15.1,
+        "air_temp_max_c": 11.3,
+        "planned_swim": null
+      },
+      {
+        "date": "2026-12-23",
+        "day_label": "Mer 23/12",
+        "status": "RED",
+        "badge": "🔴 TROP AGITÉ (> 50 cm)",
+        "wave_min_cm": 80,
+        "wave_max_cm": 138,
+        "best_hour": "07h00",
+        "best_wave_cm": 80,
+        "best_wind_kmh": 10,
+        "best_gust_kmh": 17,
+        "best_wind_dir": "NNE",
+        "max_wind_kmh": 21,
+        "max_gust_kmh": 34,
+        "sea_temp_c": 15.1,
+        "air_temp_max_c": 10.0,
+        "planned_swim": null
+      },
+      {
+        "date": "2026-12-24",
+        "day_label": "Jeu 24/12",
+        "status": "RED",
+        "badge": "🔴 TROP AGITÉ (> 50 cm)",
+        "wave_min_cm": 64,
+        "wave_max_cm": 98,
+        "best_hour": "09h00",
+        "best_wave_cm": 64,
+        "best_wind_kmh": 12,
+        "best_gust_kmh": 18,
+        "best_wind_dir": "ENE",
+        "max_wind_kmh": 18,
+        "max_gust_kmh": 38,
+        "sea_temp_c": 15.0,
+        "air_temp_max_c": 13.6,
+        "planned_swim": null
+      },
+      {
+        "date": "2026-12-25",
+        "day_label": "Ven 25/12",
+        "status": "RED",
+        "badge": "🔴 TROP AGITÉ (> 50 cm)",
+        "wave_min_cm": 66,
+        "wave_max_cm": 124,
+        "best_hour": "18h00",
+        "best_wave_cm": 66,
+        "best_wind_kmh": 14,
+        "best_gust_kmh": 28,
+        "best_wind_dir": "NO",
+        "max_wind_kmh": 36,
+        "max_gust_kmh": 80,
+        "sea_temp_c": 15.0,
+        "air_temp_max_c": 14.6,
+        "planned_swim": null
+      },
+      {
+        "date": "2026-12-26",
+        "day_label": "Sam 26/12",
+        "status": "ORANGE",
+        "badge": "🟠 CRÉNEAU PRÉCIS UNIQUEMENT",
+        "wave_min_cm": 32,
+        "wave_max_cm": 56,
+        "best_hour": "16h00",
+        "best_wave_cm": 32,
+        "best_wind_kmh": 13,
+        "best_gust_kmh": 29,
+        "best_wind_dir": "NO",
+        "max_wind_kmh": 19,
+        "max_gust_kmh": 41,
+        "sea_temp_c": 15.0,
+        "air_temp_max_c": 14.0,
+        "planned_swim": "B1-S1 MER1 — Eau libre sans palmes 25 min (~1 000 m)"
+      },
+      {
+        "date": "2026-12-27",
+        "day_label": "Dim 27/12",
+        "status": "RED",
+        "badge": "🔴 TROP AGITÉ (> 50 cm)",
+        "wave_min_cm": 118,
+        "wave_max_cm": 170,
+        "best_hour": "18h00",
+        "best_wave_cm": 118,
+        "best_wind_kmh": 30,
+        "best_gust_kmh": 76,
+        "best_wind_dir": "NNO",
+        "max_wind_kmh": 32,
+        "max_gust_kmh": 76,
+        "sea_temp_c": 14.8,
+        "air_temp_max_c": 10.7,
+        "planned_swim": null
+      },
+      {
+        "date": "2026-12-28",
+        "day_label": "Lun 28/12",
+        "status": "RED",
+        "badge": "🔴 TROP AGITÉ (> 50 cm)",
+        "wave_min_cm": 106,
+        "wave_max_cm": 134,
+        "best_hour": "17h00",
+        "best_wave_cm": 106,
+        "best_wind_kmh": 36,
+        "best_gust_kmh": 84,
+        "best_wind_dir": "NO",
+        "max_wind_kmh": 37,
+        "max_gust_kmh": 84,
+        "sea_temp_c": 14.7,
+        "air_temp_max_c": 12.2,
+        "planned_swim": null
+      },
+      {
+        "date": "2026-12-29",
+        "day_label": "Mar 29/12",
+        "status": "ORANGE",
+        "badge": "🟠 CRÉNEAU PRÉCIS UNIQUEMENT",
+        "wave_min_cm": 40,
+        "wave_max_cm": 78,
+        "best_hour": "18h00",
+        "best_wave_cm": 40,
+        "best_wind_kmh": 28,
+        "best_gust_kmh": 59,
+        "best_wind_dir": "ONO",
+        "max_wind_kmh": 28,
+        "max_gust_kmh": 59,
+        "sea_temp_c": 14.8,
+        "air_temp_max_c": 13.9,
+        "planned_swim": null
+      }
+    ]
+  },
+  "workouts": [
+    {
+      "id": "w-01-2026-12-18-B1-S0_HT0_Test_Rampe_FTP",
+      "default_date": "2026-12-18",
+      "default_done": true,
+      "name": "B1-S0 HT0 — Test Rampe FTP (calibrage ERG)",
+      "discipline": "indoor_bike",
+      "platform": "mywhoosh",
+      "description": "Test rampe progressif (base 150 W) cet après-midi sur MyWhoosh pour confirmer votre FTP réelle. Arrêter dès que la cadence chute sous 65 rpm ; FTP estimée ≈ 75 % du dernier palier tenu 1 min.",
+      "tags": [
+        "bloc1",
+        "S0",
+        "test-ftp"
+      ],
+      "duration_sec": 2460,
+      "distance_m": 0,
+      "zwo_file": "2026-12-18_B1-S0_HT0_Test_Rampe_FTP_calibrage_ERG.zwo",
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement progressif",
+          "duration_sec": 720,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 50.0,
+          "power_high_pct": 70.0,
+          "cadence": 85
+        },
+        {
+          "section": "warmup",
+          "name": "Récupération avant test",
+          "duration_sec": 180,
+          "distance_m": null,
+          "note": "",
+          "power_pct": 55.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 85
+        },
+        {
+          "section": "main",
+          "name": "Palier 1 (80%)",
+          "duration_sec": 120,
+          "distance_m": null,
+          "note": "",
+          "power_pct": 80.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 88
+        },
+        {
+          "section": "main",
+          "name": "Palier 2 (90%)",
+          "duration_sec": 120,
+          "distance_m": null,
+          "note": "",
+          "power_pct": 90.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 88
+        },
+        {
+          "section": "main",
+          "name": "Palier 3 (100%)",
+          "duration_sec": 120,
+          "distance_m": null,
+          "note": "",
+          "power_pct": 100.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 88
+        },
+        {
+          "section": "main",
+          "name": "Palier 4 (110%)",
+          "duration_sec": 120,
+          "distance_m": null,
+          "note": "",
+          "power_pct": 110.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 88
+        },
+        {
+          "section": "main",
+          "name": "Palier 5 (120%)",
+          "duration_sec": 120,
+          "distance_m": null,
+          "note": "",
+          "power_pct": 120.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 88
+        },
+        {
+          "section": "main",
+          "name": "Palier 6 (130%)",
+          "duration_sec": 120,
+          "distance_m": null,
+          "note": "",
+          "power_pct": 130.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 88
+        },
+        {
+          "section": "main",
+          "name": "Palier 7 (140%)",
+          "duration_sec": 120,
+          "distance_m": null,
+          "note": "",
+          "power_pct": 140.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 88
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme complet",
+          "duration_sec": 720,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 55.0,
+          "power_high_pct": 40.0,
+          "cadence": 80
+        }
+      ]
+    },
+    {
+      "id": "w-02-2026-12-20-B1-S0_HT-REC_Endurance_Z",
+      "default_date": "2026-12-20",
+      "default_done": true,
+      "name": "B1-S0 HT-REC — Endurance Z2 souple (45 min)",
+      "discipline": "indoor_bike",
+      "platform": "mywhoosh",
+      "description": "Récupération active jambes après le Test FTP. Zéro CAP ce week-end pour protéger le névrome (15,6 km déjà courus cette semaine). Pédales plates + baskets : geste « essuyer les pieds » en bas de pédale et cadence fluide.",
+      "tags": [
+        "bloc1",
+        "S0",
+        "endurance"
+      ],
+      "duration_sec": 2700,
+      "distance_m": 0,
+      "zwo_file": "2026-12-20_B1-S0_HT-REC_Endurance_Z2_souple_45_min.zwo",
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement",
+          "duration_sec": 480,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 48.0,
+          "power_high_pct": 62.0,
+          "cadence": 85
+        },
+        {
+          "section": "main",
+          "name": "Endurance Z2 facile",
+          "duration_sec": 1740,
+          "distance_m": null,
+          "note": "Pédalage souple, zéro tension musculaire",
+          "power_pct": 63.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 86
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": 480,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 58.0,
+          "power_high_pct": 45.0,
+          "cadence": 80
+        }
+      ]
+    },
+    {
+      "id": "w-03-2026-12-21-B1-S1_HT1_Tempo_controle",
+      "default_date": "2026-12-21",
+      "default_done": true,
+      "name": "B1-S1 HT1 — Tempo contrôlé 2x6 min (50 min)",
+      "discipline": "indoor_bike",
+      "platform": "mywhoosh",
+      "description": "Réalisée ce matin (95 W moy / 100 W NP, ressenti hyper facile). Pédales plates + baskets.",
+      "tags": [
+        "bloc1",
+        "S1",
+        "tempo"
+      ],
+      "duration_sec": 3000,
+      "distance_m": 0,
+      "zwo_file": "2026-12-21_B1-S1_HT1_Tempo_controle_2x6_min_50_min.zwo",
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement progressif",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 50.0,
+          "power_high_pct": 66.0,
+          "cadence": 85
+        },
+        {
+          "section": "main",
+          "name": "Blocs Tempo contrôlé",
+          "repeat": 2,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 360,
+              "distance_m": null,
+              "note": "Effort régulier, respiration calme",
+              "power_pct": 78.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 86
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 240,
+              "distance_m": null,
+              "note": "Récupération + hydratation",
+              "power_pct": 55.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 84
+            }
+          ]
+        },
+        {
+          "section": "main",
+          "name": "Endurance Z2 souple",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": 64.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 86
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 58.0,
+          "power_high_pct": 45.0,
+          "cadence": 80
+        }
+      ]
+    },
+    {
+      "id": "w-04-2026-12-22-B1-S1_CAP1_Footing_ultra",
+      "default_date": "2026-12-22",
+      "default_done": false,
+      "name": "B1-S1 CAP1 — Footing ultra doux 3.5 km (veille rando)",
+      "discipline": "run",
+      "platform": "garmin",
+      "description": "Toute petite sortie très souple (~24 min) sur plat la veille de la rando/trail 5–6h. Zéro relance, allure ±10 s/km, arrêt immédiat au moindre tiraillement avant-pied (névrome).",
+      "tags": [
+        "bloc1",
+        "S1",
+        "pace-only"
+      ],
+      "duration_sec": 1392,
+      "distance_m": 3500,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise en route très douce",
+          "duration_sec": null,
+          "distance_m": 1000,
+          "note": "",
+          "pace_fast_sec": 390,
+          "pace_slow_sec": 410,
+          "pace_center_sec": 400
+        },
+        {
+          "section": "main",
+          "name": "Endurance ultra souple",
+          "duration_sec": null,
+          "distance_m": 1500,
+          "note": "Foulée légère sur plat, garder les jambes fraîches pour demain",
+          "pace_fast_sec": 385,
+          "pace_slow_sec": 405,
+          "pace_center_sec": 395
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": null,
+          "distance_m": 1000,
+          "note": "",
+          "pace_fast_sec": 390,
+          "pace_slow_sec": 410,
+          "pace_center_sec": 400
+        }
+      ]
+    },
+    {
+      "id": "w-05-2026-12-23-B1-S1_TRAIL_Rando_Trail_",
+      "default_date": "2026-12-23",
+      "default_done": false,
+      "name": "B1-S1 TRAIL — Rando / Trail 5-6h avec ami",
+      "discipline": "run",
+      "platform": "garmin",
+      "description": "Sortie longue nature (5–6h). Bien s'hydrater et ralentir dans les descentes pour protéger le névrome à l'avant-pied.",
+      "tags": [
+        "bloc1",
+        "S1",
+        "rando-trail"
+      ],
+      "duration_sec": 19800,
+      "distance_m": 0,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Départ très calme",
+          "duration_sec": 1800,
+          "distance_m": null,
+          "note": "Mise en route progressive, hydratation dès les 20 premières minutes"
+        },
+        {
+          "section": "main",
+          "name": "Rando / Trail endurance libre",
+          "duration_sec": 16200,
+          "distance_m": null,
+          "note": "Allure conversationnelle, prudence dans les descentes (protection névrome), ravitaillement toutes les 45 min"
+        },
+        {
+          "section": "cooldown",
+          "name": "Fin calme & retour",
+          "duration_sec": 1800,
+          "distance_m": null,
+          "note": "Marche relâchée, hydratation + collation rapide après l'effort"
+        }
+      ]
+    },
+    {
+      "id": "w-06-2026-12-24-B1-S1_HT3_Velo_recup_tre",
+      "default_date": "2026-12-24",
+      "default_done": false,
+      "name": "B1-S1 HT3 — Vélo récup très douce Z1-Z2 (40 min)",
+      "discipline": "indoor_bike",
+      "platform": "mywhoosh",
+      "description": "Décrassage sans impact le lendemain de la rando 5–6h (ou repos complet si jambes lourdes / pied sensible). Pédales plates + baskets : pédalage très léger et fluide.",
+      "tags": [
+        "bloc1",
+        "S1",
+        "recuperation"
+      ],
+      "duration_sec": 2400,
+      "distance_m": 0,
+      "zwo_file": "2026-12-24_B1-S1_HT3_Velo_recup_tres_douce_Z1-Z2_40_min.zwo",
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise en route très douce",
+          "duration_sec": 480,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 45.0,
+          "power_high_pct": 55.0,
+          "cadence": 85
+        },
+        {
+          "section": "main",
+          "name": "Moulinage récupération Z1-Z2",
+          "duration_sec": 1440,
+          "distance_m": null,
+          "note": "Zéro tension dans les quadriceps, geste « essuyer les pieds »",
+          "power_pct": 58.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 86
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": 480,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 54.0,
+          "power_high_pct": 42.0,
+          "cadence": 80
+        }
+      ]
+    },
+    {
+      "id": "w-07-2026-12-25-B1-S1_RENFO1_Haut_du_cor",
+      "default_date": "2026-12-25",
+      "default_done": false,
+      "name": "B1-S1 RENFO1 — Haut du corps Natation, Épaules & Gainage (1h)",
+      "discipline": "strength",
+      "platform": "home",
+      "description": "Dès que tu retrouves tes 2 haltères 14 kg + élastique (facultatif le 25 déc.) : Rowing, Élastique épaules, Pecs, Haussement d'épaules, Curl (3 séries max) et Planche lestée.",
+      "tags": [
+        "bloc1",
+        "S1",
+        "renfo",
+        "haut-corps"
+      ],
+      "duration_sec": 3600,
+      "distance_m": 0,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement articulaire & mobilité",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "Cercles d'épaules, rotations thoraciques, tirages légers élastique"
+        },
+        {
+          "section": "main",
+          "name": "Circuit Traction Natation & Épaules",
+          "repeat": 4,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 300,
+              "distance_m": null,
+              "note": "Rowing buste penché 2x14 kg (3x12), Extension épaules élastique (3x15), Extension pecs allongée 2x14 kg (3x12), Haussement épaules 2x14 kg (3x12), Curl 2x14 kg (3 séries max)"
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 120,
+              "distance_m": null,
+              "note": "Récupération active + hydratation"
+            }
+          ]
+        },
+        {
+          "section": "main",
+          "name": "Gainage profond & anti-rotation",
+          "duration_sec": 840,
+          "distance_m": null,
+          "note": "3 tours : Planche avec poids (3x1 min, 1 min récup), gainage latéral 35s/côté, Crunch (3x30s)"
+        },
+        {
+          "section": "cooldown",
+          "name": "Mobilité épaules / dos & retour au calme",
+          "duration_sec": 480,
+          "distance_m": null,
+          "note": "Étirements pectoraux, dorsaux, respiration lente"
+        }
+      ]
+    },
+    {
+      "id": "w-08-2026-12-26-B1-S1_MER1_Eau_libre_san",
+      "default_date": "2026-12-26",
+      "default_done": false,
+      "name": "B1-S1 MER1 — Eau libre sans palmes 25 min (~1 000 m)",
+      "discipline": "open_water_swim",
+      "platform": "garmin",
+      "description": "CNM mer (combi 5 mm + cagoule, sans gants). 100 % SANS PALMES : reprise des appuis naturels et repérage bouée (seule fenêtre calme de la semaine ~32 cm vers 16h).",
+      "tags": [
+        "bloc1",
+        "S1",
+        "eau-libre",
+        "sans-palmes"
+      ],
+      "duration_sec": 1500,
+      "distance_m": 0,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise à l'eau & acclimatation mains/visage",
+          "duration_sec": 300,
+          "distance_m": null,
+          "note": "Nage très souple, respiration calme, allongement du bras"
+        },
+        {
+          "section": "main",
+          "name": "Blocs appuis sans palmes + orientation",
+          "repeat": 3,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 300,
+              "distance_m": null,
+              "note": "Allure endurance calme sans palmes, repérage cap tous les 6-8 coups de bras"
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 60,
+              "distance_m": null,
+              "note": "Récupération sur place / nage lente pour relâcher les épaules"
+            }
+          ]
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour plage souple",
+          "duration_sec": 120,
+          "distance_m": null,
+          "note": "Nage coulée avant sortie de l'eau (éviter l'onglée aux mains)"
+        }
+      ]
+    },
+    {
+      "id": "w-09-2026-12-26-B1-S1_HT4_Endurance_Z2_s",
+      "default_date": "2026-12-26",
+      "default_done": false,
+      "name": "B1-S1 HT4 — Endurance Z2 souple (50 min)",
+      "discipline": "indoor_bike",
+      "platform": "mywhoosh",
+      "description": "Allégée (Force Côte Bleue reportée en S2 suite au don du sang + rando 5–6h). Pédales plates + baskets : geste « essuyer les pieds » et cadence fluide 85-88 rpm.",
+      "tags": [
+        "bloc1",
+        "S1",
+        "endurance"
+      ],
+      "duration_sec": 3000,
+      "distance_m": 0,
+      "zwo_file": "2026-12-26_B1-S1_HT4_Endurance_Z2_souple_50_min.zwo",
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement progressif",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 50.0,
+          "power_high_pct": 64.0,
+          "cadence": 85
+        },
+        {
+          "section": "main",
+          "name": "Endurance Z2 fluide",
+          "duration_sec": 1800,
+          "distance_m": null,
+          "note": "Effort facile, respiration nasale/calme, zéro brûlure quadriceps",
+          "power_pct": 64.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 86
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 58.0,
+          "power_high_pct": 45.0,
+          "cadence": 80
+        }
+      ]
+    },
+    {
+      "id": "w-10-2026-12-27-B1-S1_CAP2_Sortie_douce_",
+      "default_date": "2026-12-27",
+      "default_done": false,
+      "name": "B1-S1 CAP2 — Sortie douce 5.0 km (contrôle névrome)",
+      "discipline": "run",
+      "platform": "garmin",
+      "description": "Volume réduit (5.0 km au lieu de 7.0 km) pour protéger le névrome après la rando/trail de mercredi. À faire uniquement si le pied est 100 % indolore.",
+      "tags": [
+        "bloc1",
+        "S1",
+        "pace-only"
+      ],
+      "duration_sec": 1950,
+      "distance_m": 5000,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise en route",
+          "duration_sec": null,
+          "distance_m": 1000,
+          "note": "",
+          "pace_fast_sec": 385,
+          "pace_slow_sec": 405,
+          "pace_center_sec": 395
+        },
+        {
+          "section": "main",
+          "name": "Endurance très souple",
+          "duration_sec": null,
+          "distance_m": 3000,
+          "note": "",
+          "pace_fast_sec": 375,
+          "pace_slow_sec": 395,
+          "pace_center_sec": 385
+        },
+        {
+          "section": "cooldown",
+          "name": "Fin douce",
+          "duration_sec": null,
+          "distance_m": 1000,
+          "note": "",
+          "pace_fast_sec": 390,
+          "pace_slow_sec": 410,
+          "pace_center_sec": 400
+        }
+      ]
+    },
+    {
+      "id": "w-11-2026-12-28-B1-S2_RENFO1_Haut_du_cor",
+      "default_date": "2026-12-28",
+      "default_done": false,
+      "name": "B1-S2 RENFO1 — Haut du corps Natation, Épaules & Gainage (1h)",
+      "discipline": "strength",
+      "platform": "home",
+      "description": "Ta routine maison (2 haltères 14 kg + élastique) : puissance de traction natation, stabilité épaules et gainage lesté (Curl limité à 3 séries).",
+      "tags": [
+        "bloc1",
+        "S2",
+        "renfo",
+        "haut-corps"
+      ],
+      "duration_sec": 3600,
+      "distance_m": 0,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement épaules & colonne thoracique",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "Rotations externes élastique, ouverture thoracique, pompes scapulaires"
+        },
+        {
+          "section": "main",
+          "name": "Circuit Traction Natation & Dos",
+          "repeat": 4,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 300,
+              "distance_m": null,
+              "note": "Rowing buste penché 2x14 kg (3x12-15), Extension épaules élastique (3x15), Extension pecs allongée 2x14 kg (3x12), Haussement épaules 2x14 kg (3x12), Curl 2x14 kg (3 séries)"
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 120,
+              "distance_m": null,
+              "note": "Récupération active"
+            }
+          ]
+        },
+        {
+          "section": "main",
+          "name": "Gainage complet & obliques",
+          "duration_sec": 840,
+          "distance_m": null,
+          "note": "3 tours : Planche avec poids (3x1 min), gainage latéral 40s/côté, Crunch (3x30s)"
+        },
+        {
+          "section": "cooldown",
+          "name": "Mobilité épaules / nuque & étirements",
+          "duration_sec": 480,
+          "distance_m": null,
+          "note": "Relâchement trapèzes, dorsaux et poignets"
+        }
+      ]
+    },
+    {
+      "id": "w-12-2026-12-29-B1-S2_HT1_Tempo_controle",
+      "default_date": "2026-12-29",
+      "default_done": false,
+      "name": "B1-S2 HT1 — Tempo contrôlé 3x8 min (1h)",
+      "discipline": "indoor_bike",
+      "platform": "mywhoosh",
+      "description": "Développement du tempo aérobie soutenu en mode ERG. Pédales plates + baskets : geste « essuyer les pieds » et cadence fluide pour limiter la brûlure quadriceps.",
+      "tags": [
+        "bloc1",
+        "S2",
+        "tempo"
+      ],
+      "duration_sec": 3600,
+      "distance_m": 0,
+      "zwo_file": "2026-12-29_B1-S2_HT1_Tempo_controle_3x8_min_1h.zwo",
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 50.0,
+          "power_high_pct": 68.0,
+          "cadence": 85
+        },
+        {
+          "section": "main",
+          "name": "Blocs Tempo",
+          "repeat": 3,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 480,
+              "distance_m": null,
+              "note": "Position stable, respiration ample",
+              "power_pct": 80.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 86
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 240,
+              "distance_m": null,
+              "note": "Récupération + hydratation",
+              "power_pct": 55.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 84
+            }
+          ]
+        },
+        {
+          "section": "main",
+          "name": "Transition Z2",
+          "duration_sec": 240,
+          "distance_m": null,
+          "note": "",
+          "power_pct": 64.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 86
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 60.0,
+          "power_high_pct": 45.0,
+          "cadence": 80
+        }
+      ]
+    },
+    {
+      "id": "w-13-2026-12-30-B1-S2_CAP1_Endurance_fon",
+      "default_date": "2026-12-30",
+      "default_done": false,
+      "name": "B1-S2 CAP1 — Endurance fondamentale 6.0 km",
+      "discipline": "run",
+      "platform": "garmin",
+      "description": "Sortie facile à l'allure seule (±10 s/km). Zéro forçage sur l'avant-pied.",
+      "tags": [
+        "bloc1",
+        "S2",
+        "pace-only"
+      ],
+      "duration_sec": 2330,
+      "distance_m": 6000,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise en route",
+          "duration_sec": null,
+          "distance_m": 1000,
+          "note": "",
+          "pace_fast_sec": 385,
+          "pace_slow_sec": 405,
+          "pace_center_sec": 395
+        },
+        {
+          "section": "main",
+          "name": "Endurance régulière",
+          "duration_sec": null,
+          "distance_m": 4000,
+          "note": "",
+          "pace_fast_sec": 375,
+          "pace_slow_sec": 395,
+          "pace_center_sec": 385
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": null,
+          "distance_m": 1000,
+          "note": "",
+          "pace_fast_sec": 385,
+          "pace_slow_sec": 405,
+          "pace_center_sec": 395
+        }
+      ]
+    },
+    {
+      "id": "w-14-2026-12-30-B1-S2_MER1_Eau_libre_tec",
+      "default_date": "2026-12-30",
+      "default_done": false,
+      "name": "B1-S2 MER1 — Eau libre technique & glisse 25 min (~1 000 m)",
+      "discipline": "open_water_swim",
+      "platform": "garmin",
+      "description": "CNM mer en semaine au calme (5 mm + cagoule, sans gants). 100 % SANS PALMES : travail de glisse, allongement et orientation.",
+      "tags": [
+        "bloc1",
+        "S2",
+        "eau-libre",
+        "sans-palmes"
+      ],
+      "duration_sec": 1500,
+      "distance_m": 0,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise à l'eau & glisse",
+          "duration_sec": 300,
+          "distance_m": null,
+          "note": "Allongement maximal, expiration complète dans l'eau"
+        },
+        {
+          "section": "main",
+          "name": "3x5 min technique sans palmes",
+          "repeat": 3,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 300,
+              "distance_m": null,
+              "note": "Allure endurance calme sans palmes, coude haut en prise d'eau"
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 60,
+              "distance_m": null,
+              "note": "Nage très calme + contrôle orientation"
+            }
+          ]
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour plage souple",
+          "duration_sec": 120,
+          "distance_m": null,
+          "note": "Nage fluide, relâchement bras et nuque"
+        }
+      ]
+    },
+    {
+      "id": "w-15-2026-12-31-B1-S2_HT2_Endurance_Z2_c",
+      "default_date": "2026-12-31",
+      "default_done": false,
+      "name": "B1-S2 HT2 — Endurance Z2 continue (1h)",
+      "discipline": "indoor_bike",
+      "platform": "mywhoosh",
+      "description": "Séance foncière pure pour construire la base aérobie. Pédales plates + baskets : cadence fluide 85-90 rpm et appui détendu.",
+      "tags": [
+        "bloc1",
+        "S2",
+        "endurance"
+      ],
+      "duration_sec": 3600,
+      "distance_m": 0,
+      "zwo_file": "2026-12-31_B1-S2_HT2_Endurance_Z2_continue_1h.zwo",
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 50.0,
+          "power_high_pct": 65.0,
+          "cadence": 85
+        },
+        {
+          "section": "main",
+          "name": "Endurance Z2",
+          "duration_sec": 2400,
+          "distance_m": null,
+          "note": "Régularité et hydratation toutes les 15 min",
+          "power_pct": 66.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 86
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 60.0,
+          "power_high_pct": 45.0,
+          "cadence": 80
+        }
+      ]
+    },
+    {
+      "id": "w-16-2027-01-01-B1-S2_RENFO2_Force_Jambe",
+      "default_date": "2027-01-01",
+      "default_done": false,
+      "name": "B1-S2 RENFO2 — Force Jambes Sausset, Pied & Gainage (1h)",
+      "discipline": "strength",
+      "platform": "home",
+      "description": "Force jambes avec tes 2 haltères 14 kg (bosses Côte Bleue + ischios/fessiers) et stabilité pied sans surcharge avant-pied. Déplaçable selon dispo du 1er janvier.",
+      "tags": [
+        "bloc1",
+        "S2",
+        "renfo",
+        "bas-corps"
+      ],
+      "duration_sec": 3600,
+      "distance_m": 0,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mobilité hanches + proprioception pied",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "Équilibre unipodal yeux ouverts/fermés, gainage voûte plantaire doux"
+        },
+        {
+          "section": "main",
+          "name": "Circuit Force & Unilatéral",
+          "repeat": 4,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 300,
+              "distance_m": null,
+              "note": "Squat 2x14 kg (10-12), Fentes arrière 1x14 kg (10/jambe), Pont fessier unipodal (12/côté), Chaise murale 50s"
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 120,
+              "distance_m": null,
+              "note": "Récupération + hydratation"
+            }
+          ]
+        },
+        {
+          "section": "main",
+          "name": "Ischios, fessiers & gainage dos",
+          "duration_sec": 840,
+          "distance_m": null,
+          "note": "Soulevé de terre jambes tendues 2x14 kg (3x12 — clé anti-brûlure quads vélo), Planche avec poids (3x1 min)"
+        },
+        {
+          "section": "cooldown",
+          "name": "Étirements doux & récupération pied",
+          "duration_sec": 480,
+          "distance_m": null,
+          "note": "Fessiers, ischios, mollets doux"
+        }
+      ]
+    },
+    {
+      "id": "w-17-2027-01-01-B1-S2_MER2_Eau_libre_end",
+      "default_date": "2027-01-01",
+      "default_done": false,
+      "name": "B1-S2 MER2 — Eau libre endurance & appuis 30 min (~1 200 m)",
+      "discipline": "open_water_swim",
+      "platform": "garmin",
+      "description": "CNM mer en semaine (5 mm + cagoule, sans gants). 100 % SANS PALMES : 4 blocs réguliers pour ancrer la cadence naturelle. Déplaçable selon météo ou dispo du 1er janvier.",
+      "tags": [
+        "bloc1",
+        "S2",
+        "eau-libre",
+        "sans-palmes"
+      ],
+      "duration_sec": 1800,
+      "distance_m": 0,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise à l'eau & glisse",
+          "duration_sec": 360,
+          "distance_m": null,
+          "note": "Allongement maximal, expiration complète dans l'eau"
+        },
+        {
+          "section": "main",
+          "name": "4x4 min allure régulière sans palmes",
+          "repeat": 4,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 240,
+              "distance_m": null,
+              "note": "Allure endurance active sans palmes, coude haut en prise d'eau"
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 60,
+              "distance_m": null,
+              "note": "Nage très calme + contrôle orientation"
+            }
+          ]
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour plage souple",
+          "duration_sec": 240,
+          "distance_m": null,
+          "note": "Nage fluide, relâchement bras et nuque"
+        }
+      ]
+    },
+    {
+      "id": "w-18-2027-01-02-B1-S2_HT3_Force_Cote_Ble",
+      "default_date": "2027-01-02",
+      "default_done": false,
+      "name": "B1-S2 HT3 — Force Côte Bleue 4x5 min (1h)",
+      "discipline": "indoor_bike",
+      "platform": "mywhoosh",
+      "description": "Renforcement spécifique bosses 5-7 % en force assise (70 rpm). Pédales plates + baskets : geste « essuyer les pieds » en bas de pédale pour répartir l'effort.",
+      "tags": [
+        "bloc1",
+        "S2",
+        "force"
+      ],
+      "duration_sec": 3600,
+      "distance_m": 0,
+      "zwo_file": "2027-01-02_B1-S2_HT3_Force_Cote_Bleue_4x5_min_1h.zwo",
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 50.0,
+          "power_high_pct": 68.0,
+          "cadence": 85
+        },
+        {
+          "section": "main",
+          "name": "Blocs Force",
+          "repeat": 4,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 300,
+              "distance_m": null,
+              "note": "Basse cadence fluide, buste immobile",
+              "power_pct": 82.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 70
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 240,
+              "distance_m": null,
+              "note": "Tourner les jambes en souplesse",
+              "power_pct": 58.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 88
+            }
+          ]
+        },
+        {
+          "section": "main",
+          "name": "Stabilisation Z2",
+          "duration_sec": 240,
+          "distance_m": null,
+          "note": "",
+          "power_pct": 64.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 86
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 60.0,
+          "power_high_pct": 45.0,
+          "cadence": 80
+        }
+      ]
+    },
+    {
+      "id": "w-19-2027-01-03-B1-S2_CAP2_Sortie_contin",
+      "default_date": "2027-01-03",
+      "default_done": false,
+      "name": "B1-S2 CAP2 — Sortie continue 7.5 km",
+      "discipline": "run",
+      "platform": "garmin",
+      "description": "Progression douce (+8 % hebdo vs S1). Allure régulière sur parcours souple.",
+      "tags": [
+        "bloc1",
+        "S2",
+        "pace-only"
+      ],
+      "duration_sec": 2880,
+      "distance_m": 7500,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise en route",
+          "duration_sec": null,
+          "distance_m": 1500,
+          "note": "",
+          "pace_fast_sec": 380,
+          "pace_slow_sec": 400,
+          "pace_center_sec": 390
+        },
+        {
+          "section": "main",
+          "name": "Allure endurance active",
+          "duration_sec": null,
+          "distance_m": 5000,
+          "note": "",
+          "pace_fast_sec": 370,
+          "pace_slow_sec": 390,
+          "pace_center_sec": 380
+        },
+        {
+          "section": "cooldown",
+          "name": "Fin douce",
+          "duration_sec": null,
+          "distance_m": 1000,
+          "note": "",
+          "pace_fast_sec": 385,
+          "pace_slow_sec": 405,
+          "pace_center_sec": 395
+        }
+      ]
+    },
+    {
+      "id": "w-20-2027-01-04-B1-S3_RENFO1_Haut_du_cor",
+      "default_date": "2027-01-04",
+      "default_done": false,
+      "name": "B1-S3 RENFO1 — Haut du corps Natation, Épaules & Gainage (1h)",
+      "discipline": "strength",
+      "platform": "home",
+      "description": "Semaine clé : ta routine maison (2 haltères 14 kg + élastique) en endurance de force pour tenir 1 500 m sans palmes + Planche lestée.",
+      "tags": [
+        "bloc1",
+        "S3",
+        "renfo",
+        "haut-corps"
+      ],
+      "duration_sec": 3600,
+      "distance_m": 0,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement épaules & mobilité thoracique",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "Coiffe des rotateurs à l'élastique, ouverture épaules"
+        },
+        {
+          "section": "main",
+          "name": "Circuit Endurance de Force Natation",
+          "repeat": 4,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 300,
+              "distance_m": null,
+              "note": "Rowing buste penché 2x14 kg (3x15), Extension épaules élastique (3x20), Extension pecs allongée 2x14 kg (3x12-15), Haussement épaules 2x14 kg (3x12), Curl 2x14 kg (3 séries)"
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 120,
+              "distance_m": null,
+              "note": "Récupération active"
+            }
+          ]
+        },
+        {
+          "section": "main",
+          "name": "Gainage spécifique triathlon",
+          "duration_sec": 840,
+          "distance_m": null,
+          "note": "3 tours : Planche avec poids (3x1 min), gainage latéral 45s/côté, Crunch (3x30s)"
+        },
+        {
+          "section": "cooldown",
+          "name": "Étirements épaules, dorsaux & respiration",
+          "duration_sec": 480,
+          "distance_m": null,
+          "note": "Relâchement complet du haut du corps"
+        }
+      ]
+    },
+    {
+      "id": "w-21-2027-01-05-B1-S3_HT1_Sweet_Spot_3x1",
+      "default_date": "2027-01-05",
+      "default_done": false,
+      "name": "B1-S3 HT1 — Sweet Spot 3x10 min (1h)",
+      "discipline": "indoor_bike",
+      "platform": "mywhoosh",
+      "description": "Séance phare aérobie : 30 min cumulées en Sweet Spot (85 % FTP). Pédales plates + baskets : garder une cadence haute (88-92 rpm) et « essuyer les pieds » pour soulager les cuisses.",
+      "tags": [
+        "bloc1",
+        "S3",
+        "sweetspot"
+      ],
+      "duration_sec": 3600,
+      "distance_m": 0,
+      "zwo_file": "2027-01-05_B1-S3_HT1_Sweet_Spot_3x10_min_1h.zwo",
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 50.0,
+          "power_high_pct": 70.0,
+          "cadence": 85
+        },
+        {
+          "section": "main",
+          "name": "Blocs Sweet Spot",
+          "repeat": 3,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 600,
+              "distance_m": null,
+              "note": "Effort soutenu mais contrôlé",
+              "power_pct": 85.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 88
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 240,
+              "distance_m": null,
+              "note": "Récupération active",
+              "power_pct": 55.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 84
+            }
+          ]
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": 480,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 60.0,
+          "power_high_pct": 45.0,
+          "cadence": 80
+        }
+      ]
+    },
+    {
+      "id": "w-22-2027-01-06-B1-S3_CAP1_Endurance_rap",
+      "default_date": "2027-01-06",
+      "default_done": false,
+      "name": "B1-S3 CAP1 — Endurance + rappels allure 6.5 km",
+      "discipline": "run",
+      "platform": "garmin",
+      "description": "4 blocs doux à 6'10\"/km (uniquement si pied 100 % indolore, sinon rester à 6'25\").",
+      "tags": [
+        "bloc1",
+        "S3",
+        "pace-only"
+      ],
+      "duration_sec": 2480,
+      "distance_m": 6500,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise en route",
+          "duration_sec": null,
+          "distance_m": 1500,
+          "note": "",
+          "pace_fast_sec": 380,
+          "pace_slow_sec": 400,
+          "pace_center_sec": 390
+        },
+        {
+          "section": "main",
+          "name": "Rappels allure régulière",
+          "repeat": 4,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": null,
+              "distance_m": 800,
+              "note": "Foulée dynamique mais souple",
+              "pace_fast_sec": 360,
+              "pace_slow_sec": 380,
+              "pace_center_sec": 370
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": null,
+              "distance_m": 200,
+              "note": "Récupération trot doux",
+              "pace_fast_sec": 385,
+              "pace_slow_sec": 405,
+              "pace_center_sec": 395
+            }
+          ]
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": null,
+          "distance_m": 1000,
+          "note": "",
+          "pace_fast_sec": 385,
+          "pace_slow_sec": 405,
+          "pace_center_sec": 395
+        }
+      ]
+    },
+    {
+      "id": "w-23-2027-01-06-B1-S3_MER1_Eau_libre_app",
+      "default_date": "2027-01-06",
+      "default_done": false,
+      "name": "B1-S3 MER1 — Eau libre appuis & orientation 25 min (~1 000 m)",
+      "discipline": "open_water_swim",
+      "platform": "garmin",
+      "description": "CNM mer en semaine au calme (5 mm + cagoule, sans gants). 100 % SANS PALMES : repérage cap régulier et amplitude bras.",
+      "tags": [
+        "bloc1",
+        "S3",
+        "eau-libre",
+        "sans-palmes"
+      ],
+      "duration_sec": 1500,
+      "distance_m": 0,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise en route souple",
+          "duration_sec": 300,
+          "distance_m": null,
+          "note": "Nage relâchée, acclimatation eau fraîche"
+        },
+        {
+          "section": "main",
+          "name": "3x5 min appuis + repérage cap",
+          "repeat": 3,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 300,
+              "distance_m": null,
+              "note": "Endurance fluide sans palmes, coup d'œil bouée tous les 6 coups de bras"
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 60,
+              "distance_m": null,
+              "note": "Récupération calme"
+            }
+          ]
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour plage souple",
+          "duration_sec": 120,
+          "distance_m": null,
+          "note": "Nage coulée avant sortie"
+        }
+      ]
+    },
+    {
+      "id": "w-24-2027-01-07-B1-S3_HT2_Endurance_Z2_V",
+      "default_date": "2027-01-07",
+      "default_done": false,
+      "name": "B1-S3 HT2 — Endurance Z2 + Vélocité (1h)",
+      "discipline": "indoor_bike",
+      "platform": "mywhoosh",
+      "description": "Récupération active aérobie entre les deux séances clés vélo. Pédales plates + baskets : pédalage léger et fluide.",
+      "tags": [
+        "bloc1",
+        "S3",
+        "endurance"
+      ],
+      "duration_sec": 3600,
+      "distance_m": 0,
+      "zwo_file": "2027-01-07_B1-S3_HT2_Endurance_Z2_Velocite_1h.zwo",
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 50.0,
+          "power_high_pct": 65.0,
+          "cadence": 85
+        },
+        {
+          "section": "main",
+          "name": "Z2 + Vélocité",
+          "repeat": 4,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 480,
+              "distance_m": null,
+              "note": "",
+              "power_pct": 67.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 85
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 120,
+              "distance_m": null,
+              "note": "Souplesse cheville et cadence haute",
+              "power_pct": 74.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 96
+            }
+          ]
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 60.0,
+          "power_high_pct": 45.0,
+          "cadence": 80
+        }
+      ]
+    },
+    {
+      "id": "w-25-2027-01-08-B1-S3_RENFO2_Force_Jambe",
+      "default_date": "2027-01-08",
+      "default_done": false,
+      "name": "B1-S3 RENFO2 — Force Jambes Sausset, Pied & Gainage (1h)",
+      "discipline": "strength",
+      "platform": "home",
+      "description": "Consolidation force jambes (2 haltères 14 kg) pour la simulation côte de Sausset du lendemain + protection pied (névrome).",
+      "tags": [
+        "bloc1",
+        "S3",
+        "renfo",
+        "bas-corps"
+      ],
+      "duration_sec": 3600,
+      "distance_m": 0,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mobilité hanches + activation pied/chevilles",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "Équilibre unipodal, activation fessiers, mobilisation douce orteils"
+        },
+        {
+          "section": "main",
+          "name": "Circuit Force Côte Bleue",
+          "repeat": 4,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 300,
+              "distance_m": null,
+              "note": "Squat 2x14 kg tempo lent (12), Fentes arrière 1x14 kg (10/jambe), Pont fessier (15/côté), Chaise murale 60s"
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 120,
+              "distance_m": null,
+              "note": "Récupération active"
+            }
+          ]
+        },
+        {
+          "section": "main",
+          "name": "Stabilité bassin & chaîne postérieure",
+          "duration_sec": 840,
+          "distance_m": null,
+          "note": "Soulevé de terre jambes tendues 2x14 kg (3x12 — ischios/fessiers), Planche avec poids (3x1 min)"
+        },
+        {
+          "section": "cooldown",
+          "name": "Étirements doux & récupération",
+          "duration_sec": 480,
+          "distance_m": null,
+          "note": "Quadriceps, fessiers, psoas, mollets"
+        }
+      ]
+    },
+    {
+      "id": "w-26-2027-01-08-B1-S3_MER2_Eau_libre_all",
+      "default_date": "2027-01-08",
+      "default_done": false,
+      "name": "B1-S3 MER2 — Eau libre allure Sausset 35 min (~1 400 m)",
+      "discipline": "open_water_swim",
+      "platform": "garmin",
+      "description": "CNM mer en semaine (5 mm + cagoule, sans gants). 100 % SANS PALMES : deux blocs soutenus pour s'approcher de la distance M (1 500 m). Arrêter plus tôt si froid aux mains.",
+      "tags": [
+        "bloc1",
+        "S3",
+        "eau-libre",
+        "sans-palmes",
+        "sausset"
+      ],
+      "duration_sec": 2100,
+      "distance_m": 0,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise en route progressive",
+          "duration_sec": 360,
+          "distance_m": null,
+          "note": "Nage souple, prise de repères visuels sur la côte/bouées"
+        },
+        {
+          "section": "main",
+          "name": "2x10 min allure régulière Sausset",
+          "repeat": 2,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 600,
+              "distance_m": null,
+              "note": "Allure continue sans palmes (cible 2'10\"-2'20\"/100m), trajectoire tendue"
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 120,
+              "distance_m": null,
+              "note": "Récupération nage très calme"
+            }
+          ]
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour plage relâché",
+          "duration_sec": 300,
+          "distance_m": null,
+          "note": "Nage ample et souple"
+        }
+      ]
+    },
+    {
+      "id": "w-27-2027-01-09-B1-S3_HT3_Simulation_Cot",
+      "default_date": "2027-01-09",
+      "default_done": false,
+      "name": "B1-S3 HT3 — Simulation Côte principale Sausset (1h)",
+      "discipline": "indoor_bike",
+      "platform": "mywhoosh",
+      "description": "Simule les 2 passages dans la côte principale de 2.4 km (8 min en force) + 2 bosses courtes. Pédales plates + baskets : geste « essuyer les pieds » dans les côtes pour préserver les quadriceps.",
+      "tags": [
+        "bloc1",
+        "S3",
+        "force",
+        "sausset"
+      ],
+      "duration_sec": 3600,
+      "distance_m": 0,
+      "zwo_file": "2027-01-09_B1-S3_HT3_Simulation_Cote_principale_Sausset_1h.zwo",
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 50.0,
+          "power_high_pct": 70.0,
+          "cadence": 85
+        },
+        {
+          "section": "main",
+          "name": "2x Côte principale (2.4 km)",
+          "repeat": 2,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 480,
+              "distance_m": null,
+              "note": "Force assise continue, simule 4-7 %",
+              "power_pct": 84.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 70
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 300,
+              "distance_m": null,
+              "note": "Descente / récupération active",
+              "power_pct": 58.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 88
+            }
+          ]
+        },
+        {
+          "section": "main",
+          "name": "2x Bosses courtes",
+          "repeat": 2,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 240,
+              "distance_m": null,
+              "note": "Relance propre en côte",
+              "power_pct": 86.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 74
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 180,
+              "distance_m": null,
+              "note": "",
+              "power_pct": 55.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 86
+            }
+          ]
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 60.0,
+          "power_high_pct": 45.0,
+          "cadence": 80
+        }
+      ]
+    },
+    {
+      "id": "w-28-2027-01-10-B1-S3_CAP2_Sortie_refere",
+      "default_date": "2027-01-10",
+      "default_done": false,
+      "name": "B1-S3 CAP2 — Sortie référence 8.0 km",
+      "discipline": "run",
+      "platform": "garmin",
+      "description": "Consolidation du repère 8 km à 6'15\"/km (±10 s/km) sans dépasser le volume prudent (14.5 km/sem).",
+      "tags": [
+        "bloc1",
+        "S3",
+        "pace-only"
+      ],
+      "duration_sec": 3042,
+      "distance_m": 8000,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise en route",
+          "duration_sec": null,
+          "distance_m": 1500,
+          "note": "",
+          "pace_fast_sec": 380,
+          "pace_slow_sec": 400,
+          "pace_center_sec": 390
+        },
+        {
+          "section": "main",
+          "name": "Allure référence reprise",
+          "duration_sec": null,
+          "distance_m": 5500,
+          "note": "",
+          "pace_fast_sec": 365,
+          "pace_slow_sec": 385,
+          "pace_center_sec": 375
+        },
+        {
+          "section": "cooldown",
+          "name": "Fin douce",
+          "duration_sec": null,
+          "distance_m": 1000,
+          "note": "",
+          "pace_fast_sec": 385,
+          "pace_slow_sec": 405,
+          "pace_center_sec": 395
+        }
+      ]
+    },
+    {
+      "id": "w-29-2027-01-11-B1-S4_RENFO1_Mobilite_Ep",
+      "default_date": "2027-01-11",
+      "default_done": false,
+      "name": "B1-S4 RENFO1 — Mobilité Épaules, Gainage & Entretien léger (45 min)",
+      "discipline": "strength",
+      "platform": "home",
+      "description": "Semaine d'assimilation : charge réduite (45 min) pour assimiler le Bloc 1 tout en gardant la mobilité.",
+      "tags": [
+        "bloc1",
+        "S4",
+        "renfo",
+        "assimilation"
+      ],
+      "duration_sec": 2700,
+      "distance_m": 0,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mobilité articulaire globale",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "Épaules, rachis thoracique, hanches"
+        },
+        {
+          "section": "main",
+          "name": "Entretien léger haut du corps",
+          "repeat": 2,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 300,
+              "distance_m": null,
+              "note": "Tirage élastique léger (12), pompes faciles (8-10), Y-T-W épaules (10)"
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 120,
+              "distance_m": null,
+              "note": "Récupération calme"
+            }
+          ]
+        },
+        {
+          "section": "main",
+          "name": "Gainage doux & respiration",
+          "duration_sec": 660,
+          "distance_m": null,
+          "note": "2 tours : planche 40s, latéral 30s/côté, dead-bug 10 rép"
+        },
+        {
+          "section": "cooldown",
+          "name": "Étirements longs & relâchement",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "Dos, pectoraux, nuque"
+        }
+      ]
+    },
+    {
+      "id": "w-30-2027-01-12-B1-S4_HT1_Endurance_faci",
+      "default_date": "2027-01-12",
+      "default_done": false,
+      "name": "B1-S4 HT1 — Endurance facile Z2 (50 min)",
+      "discipline": "indoor_bike",
+      "platform": "mywhoosh",
+      "description": "Semaine d'assimilation : volume réduit, pédalage souple pour absorber le Bloc 1. Pédales plates + baskets : appui léger et fluide.",
+      "tags": [
+        "bloc1",
+        "S4",
+        "assimilation"
+      ],
+      "duration_sec": 3000,
+      "distance_m": 0,
+      "zwo_file": "2027-01-12_B1-S4_HT1_Endurance_facile_Z2_50_min.zwo",
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 50.0,
+          "power_high_pct": 62.0,
+          "cadence": 85
+        },
+        {
+          "section": "main",
+          "name": "Endurance douce",
+          "duration_sec": 1800,
+          "distance_m": null,
+          "note": "",
+          "power_pct": 63.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 86
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 58.0,
+          "power_high_pct": 45.0,
+          "cadence": 80
+        }
+      ]
+    },
+    {
+      "id": "w-31-2027-01-13-B1-S4_CAP1_Footing_recup",
+      "default_date": "2027-01-13",
+      "default_done": false,
+      "name": "B1-S4 CAP1 — Footing récupération 5.5 km",
+      "discipline": "run",
+      "platform": "garmin",
+      "description": "Semaine légère : privilégier la fraîcheur du pied et du névrome.",
+      "tags": [
+        "bloc1",
+        "S4",
+        "pace-only",
+        "assimilation"
+      ],
+      "duration_sec": 2160,
+      "distance_m": 5500,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise en route",
+          "duration_sec": null,
+          "distance_m": 1000,
+          "note": "",
+          "pace_fast_sec": 385,
+          "pace_slow_sec": 405,
+          "pace_center_sec": 395
+        },
+        {
+          "section": "main",
+          "name": "Endurance très souple",
+          "duration_sec": null,
+          "distance_m": 3500,
+          "note": "",
+          "pace_fast_sec": 380,
+          "pace_slow_sec": 400,
+          "pace_center_sec": 390
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": null,
+          "distance_m": 1000,
+          "note": "",
+          "pace_fast_sec": 390,
+          "pace_slow_sec": 410,
+          "pace_center_sec": 400
+        }
+      ]
+    },
+    {
+      "id": "w-32-2027-01-13-B1-S4_MER1_Eau_libre_gli",
+      "default_date": "2027-01-13",
+      "default_done": false,
+      "name": "B1-S4 MER1 — Eau libre glisse & relâchement 25 min (~1 000 m)",
+      "discipline": "open_water_swim",
+      "platform": "garmin",
+      "description": "CNM mer en semaine (5 mm + cagoule, sans gants). 100 % SANS PALMES : sortie assimilation en glisse, zéro recherche de chrono.",
+      "tags": [
+        "bloc1",
+        "S4",
+        "eau-libre",
+        "sans-palmes",
+        "assimilation"
+      ],
+      "duration_sec": 1500,
+      "distance_m": 0,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise à l'eau calme",
+          "duration_sec": 300,
+          "distance_m": null,
+          "note": "Respiration posée, relâchement épaules"
+        },
+        {
+          "section": "main",
+          "name": "Nage continue souple sans palmes",
+          "duration_sec": 900,
+          "distance_m": null,
+          "note": "Glisse, amplitude, plaisir en mer"
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour plage tranquille",
+          "duration_sec": 300,
+          "distance_m": null,
+          "note": "Sortie avant refroidissement des mains"
+        }
+      ]
+    },
+    {
+      "id": "w-33-2027-01-14-B1-S4_HT2_Rappels_Tempo_",
+      "default_date": "2027-01-14",
+      "default_done": false,
+      "name": "B1-S4 HT2 — Rappels Tempo légers 2x8 min (50 min)",
+      "discipline": "indoor_bike",
+      "platform": "mywhoosh",
+      "description": "Maintien du tonus musculaire sans fatigue résiduelle. Pédales plates + baskets : cadence fluide et geste « essuyer les pieds ».",
+      "tags": [
+        "bloc1",
+        "S4",
+        "assimilation"
+      ],
+      "duration_sec": 3000,
+      "distance_m": 0,
+      "zwo_file": "2027-01-14_B1-S4_HT2_Rappels_Tempo_legers_2x8_min_50_min.zwo",
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 50.0,
+          "power_high_pct": 66.0,
+          "cadence": 85
+        },
+        {
+          "section": "main",
+          "name": "Rappels Tempo",
+          "repeat": 2,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 480,
+              "distance_m": null,
+              "note": "",
+              "power_pct": 78.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 88
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 300,
+              "distance_m": null,
+              "note": "",
+              "power_pct": 55.0,
+              "power_low_pct": null,
+              "power_high_pct": null,
+              "cadence": 85
+            }
+          ]
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": 840,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 60.0,
+          "power_high_pct": 45.0,
+          "cadence": 80
+        }
+      ]
+    },
+    {
+      "id": "w-34-2027-01-15-B1-S4_RENFO2_Stabilite_P",
+      "default_date": "2027-01-15",
+      "default_done": false,
+      "name": "B1-S4 RENFO2 — Stabilité Pied, Gainage & Mobilité hanches (45 min)",
+      "discipline": "strength",
+      "platform": "home",
+      "description": "Semaine d'assimilation : zéro fatigue musculaire, priorité fraîcheur du pied (névrome) et souplesse.",
+      "tags": [
+        "bloc1",
+        "S4",
+        "renfo",
+        "assimilation"
+      ],
+      "duration_sec": 2700,
+      "distance_m": 0,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Routine pied & équilibre (pieds nus)",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "Proprioception douce, mobilité chevilles et orteils"
+        },
+        {
+          "section": "main",
+          "name": "Entretien doux bas du corps",
+          "repeat": 2,
+          "steps": [
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 300,
+              "distance_m": null,
+              "note": "Pont fessier (12), squats au poids du corps (10), marche élastique douce (10 pas)"
+            },
+            {
+              "section": "main",
+              "name": "",
+              "duration_sec": 120,
+              "distance_m": null,
+              "note": "Récupération calme"
+            }
+          ]
+        },
+        {
+          "section": "main",
+          "name": "Gainage lombaire & bassin",
+          "duration_sec": 660,
+          "distance_m": null,
+          "note": "Bird-dog lent, planche frontale douce, respiration diaphragmatique"
+        },
+        {
+          "section": "cooldown",
+          "name": "Mobilité hanches & étirements complets",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "Psoas, fessiers, ischios, mollets"
+        }
+      ]
+    },
+    {
+      "id": "w-35-2027-01-15-B1-S4_MER2_Eau_libre_sou",
+      "default_date": "2027-01-15",
+      "default_done": false,
+      "name": "B1-S4 MER2 — Eau libre souple assimilation 25 min (~1 000 m)",
+      "discipline": "open_water_swim",
+      "platform": "garmin",
+      "description": "CNM mer en semaine (5 mm + cagoule, sans gants). 100 % SANS PALMES : sortie plaisir en glisse pour boucler le Bloc 1 en fraîcheur.",
+      "tags": [
+        "bloc1",
+        "S4",
+        "eau-libre",
+        "sans-palmes",
+        "assimilation"
+      ],
+      "duration_sec": 1500,
+      "distance_m": 0,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise à l'eau calme",
+          "duration_sec": 300,
+          "distance_m": null,
+          "note": "Respiration posée, relâchement épaules"
+        },
+        {
+          "section": "main",
+          "name": "Nage continue souple sans palmes",
+          "duration_sec": 900,
+          "distance_m": null,
+          "note": "Glisse, amplitude, plaisir en mer sans recherche de chrono"
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour plage tranquille",
+          "duration_sec": 300,
+          "distance_m": null,
+          "note": "Sortie de l'eau avant refroidissement des mains"
+        }
+      ]
+    },
+    {
+      "id": "w-36-2027-01-16-B1-S4_HT3_Endurance_Z2_s",
+      "default_date": "2027-01-16",
+      "default_done": false,
+      "name": "B1-S4 HT3 — Endurance Z2 souple (55 min)",
+      "discipline": "indoor_bike",
+      "platform": "mywhoosh",
+      "description": "Clôture du Bloc 1 en fraîcheur avant montée en charge du Bloc 2. Pédales plates + baskets : pédalage souple et relâché.",
+      "tags": [
+        "bloc1",
+        "S4",
+        "assimilation"
+      ],
+      "duration_sec": 3300,
+      "distance_m": 0,
+      "zwo_file": "2027-01-16_B1-S4_HT3_Endurance_Z2_souple_55_min.zwo",
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Échauffement",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 50.0,
+          "power_high_pct": 65.0,
+          "cadence": 85
+        },
+        {
+          "section": "main",
+          "name": "Endurance Z2",
+          "duration_sec": 2100,
+          "distance_m": null,
+          "note": "",
+          "power_pct": 65.0,
+          "power_low_pct": null,
+          "power_high_pct": null,
+          "cadence": 86
+        },
+        {
+          "section": "cooldown",
+          "name": "Retour au calme",
+          "duration_sec": 600,
+          "distance_m": null,
+          "note": "",
+          "power_pct": null,
+          "power_low_pct": 60.0,
+          "power_high_pct": 45.0,
+          "cadence": 80
+        }
+      ]
+    },
+    {
+      "id": "w-37-2027-01-17-B1-S4_CAP2_Sortie_relach",
+      "default_date": "2027-01-17",
+      "default_done": false,
+      "name": "B1-S4 CAP2 — Sortie relâchée 6.5 km",
+      "discipline": "run",
+      "platform": "garmin",
+      "description": "Fin de semaine d'assimilation (12.0 km CAP au total).",
+      "tags": [
+        "bloc1",
+        "S4",
+        "pace-only",
+        "assimilation"
+      ],
+      "duration_sec": 2500,
+      "distance_m": 6500,
+      "zwo_file": null,
+      "steps": [
+        {
+          "section": "warmup",
+          "name": "Mise en route",
+          "duration_sec": null,
+          "distance_m": 1500,
+          "note": "",
+          "pace_fast_sec": 380,
+          "pace_slow_sec": 400,
+          "pace_center_sec": 390
+        },
+        {
+          "section": "main",
+          "name": "Endurance fluide",
+          "duration_sec": null,
+          "distance_m": 4000,
+          "note": "",
+          "pace_fast_sec": 370,
+          "pace_slow_sec": 390,
+          "pace_center_sec": 380
+        },
+        {
+          "section": "cooldown",
+          "name": "Fin douce",
+          "duration_sec": null,
+          "distance_m": 1000,
+          "note": "",
+          "pace_fast_sec": 385,
+          "pace_slow_sec": 405,
+          "pace_center_sec": 395
+        }
+      ]
+    }
+  ]
+}
