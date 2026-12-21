@@ -217,13 +217,54 @@ h2 {
 }
 
 .day-col-head {
-  display: none;
-  font-size: 11px;
+  display: block;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: var(--muted);
-  padding: 0 4px;
+  color: var(--text);
+  padding: 6px 4px 0;
+}
+
+@media (max-width: 1023px) {
+  .app-header {
+    padding: calc(6px + env(safe-area-inset-top)) 14px 8px;
+  }
+  .eyebrow {
+    display: none;
+  }
+  .header-inner {
+    align-items: center;
+    gap: 8px;
+  }
+  .header-inner > div:first-child {
+    min-width: 0;
+    flex: 1;
+  }
+  h1 {
+    margin: 0;
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .chip {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
+  .progress-wrap {
+    margin-top: 6px;
+  }
+  .progress-meta {
+    font-size: 11px;
+    margin-bottom: 3px;
+  }
+  .progress-track {
+    height: 4px;
+  }
+  .day-col {
+    gap: 6px;
+  }
 }
 
 .day-rest {
@@ -254,6 +295,9 @@ h2 {
   }
   .day-col-head {
     display: block;
+    font-size: 11px;
+    color: var(--muted);
+    padding: 0 4px;
   }
   .week-7cols .card {
     padding: 10px 11px;
