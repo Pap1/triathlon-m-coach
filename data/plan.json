@@ -4,7 +4,7 @@
   "race_date": "2027-05-08",
   "default_ftp_w": 165,
   "pace_tolerance_sec": 10,
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "sea_weather": {
     "updated_at": "2026-12-20 20:06",
     "spot": "CNM — Pointe du Rocher (Nord Catalans, Marseille)",
@@ -460,7 +460,7 @@
     {
       "id": "w-04-2026-12-22-B1-S1_CAP1_Footing_ultra",
       "default_date": "2026-12-22",
-      "default_done": false,
+      "default_done": true,
       "name": "B1-S1 CAP1 — Footing ultra doux 3.5 km (veille rando)",
       "discipline": "run",
       "platform": "garmin",
