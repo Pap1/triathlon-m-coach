@@ -4,7 +4,7 @@
   "race_date": "2027-05-08",
   "default_ftp_w": 165,
   "pace_tolerance_sec": 10,
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "sea_weather": {
     "updated_at": "2026-12-22 18:19",
     "spot": "CNM — Pointe du Rocher (Nord Catalans, Marseille)",
@@ -509,7 +509,7 @@
     {
       "id": "w-05-2026-12-23-B1-S1_TRAIL_Rando_Trail_",
       "default_date": "2026-12-23",
-      "default_done": false,
+      "default_done": true,
       "name": "B1-S1 TRAIL — Rando / Trail 5-6h avec ami",
       "discipline": "run",
       "platform": "garmin",
