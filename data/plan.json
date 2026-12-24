@@ -4,7 +4,7 @@
   "race_date": "2027-05-08",
   "default_ftp_w": 165,
   "pace_tolerance_sec": 10,
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "sea_weather": {
     "updated_at": "2026-12-22 18:19",
     "spot": "CNM — Pointe du Rocher (Nord Catalans, Marseille)",
@@ -547,59 +547,7 @@
       ]
     },
     {
-      "id": "w-06-2026-12-24-B1-S1_HT3_Velo_recup_tre",
-      "default_date": "2026-12-24",
-      "default_done": false,
-      "name": "B1-S1 HT3 — Vélo récup très douce Z1-Z2 (40 min)",
-      "discipline": "indoor_bike",
-      "platform": "mywhoosh",
-      "description": "Décrassage sans impact le lendemain de la rando 5–6h (ou repos complet si jambes lourdes / pied sensible). Pédales plates + baskets : pédalage très léger et fluide.",
-      "tags": [
-        "bloc1",
-        "S1",
-        "recuperation"
-      ],
-      "duration_sec": 2400,
-      "distance_m": 0,
-      "zwo_file": "2026-12-24_B1-S1_HT3_Velo_recup_tres_douce_Z1-Z2_40_min.zwo",
-      "steps": [
-        {
-          "section": "warmup",
-          "name": "Mise en route très douce",
-          "duration_sec": 480,
-          "distance_m": null,
-          "note": "",
-          "power_pct": null,
-          "power_low_pct": 45.0,
-          "power_high_pct": 55.0,
-          "cadence": 85
-        },
-        {
-          "section": "main",
-          "name": "Moulinage récupération Z1-Z2",
-          "duration_sec": 1440,
-          "distance_m": null,
-          "note": "Zéro tension dans les quadriceps, geste « essuyer les pieds »",
-          "power_pct": 58.0,
-          "power_low_pct": null,
-          "power_high_pct": null,
-          "cadence": 86
-        },
-        {
-          "section": "cooldown",
-          "name": "Retour au calme",
-          "duration_sec": 480,
-          "distance_m": null,
-          "note": "",
-          "power_pct": null,
-          "power_low_pct": 54.0,
-          "power_high_pct": 42.0,
-          "cadence": 80
-        }
-      ]
-    },
-    {
-      "id": "w-07-2026-12-25-B1-S1_RENFO1_Haut_du_cor",
+      "id": "w-06-2026-12-25-B1-S1_RENFO1_Haut_du_cor",
       "default_date": "2026-12-25",
       "default_done": false,
       "name": "B1-S1 RENFO1 — Haut du corps Natation, Épaules & Gainage (1h)",
@@ -661,7 +609,7 @@
       ]
     },
     {
-      "id": "w-08-2026-12-26-B1-S1_MER1_Eau_libre_san",
+      "id": "w-07-2026-12-26-B1-S1_MER1_Eau_libre_san",
       "default_date": "2026-12-26",
       "default_done": false,
       "name": "B1-S1 MER1 — Eau libre sans palmes 25 min (~1 000 m)",
@@ -716,7 +664,7 @@
       ]
     },
     {
-      "id": "w-09-2026-12-26-B1-S1_HT4_Endurance_Z2_s",
+      "id": "w-08-2026-12-26-B1-S1_HT4_Endurance_Z2_s",
       "default_date": "2026-12-26",
       "default_done": false,
       "name": "B1-S1 HT4 — Endurance Z2 souple (50 min)",
@@ -768,56 +716,7 @@
       ]
     },
     {
-      "id": "w-10-2026-12-27-B1-S1_CAP2_Sortie_douce_",
-      "default_date": "2026-12-27",
-      "default_done": false,
-      "name": "B1-S1 CAP2 — Sortie douce 5.0 km (contrôle névrome)",
-      "discipline": "run",
-      "platform": "garmin",
-      "description": "Volume réduit (5.0 km au lieu de 7.0 km) pour protéger le névrome après la rando/trail de mercredi. À faire uniquement si le pied est 100 % indolore.",
-      "tags": [
-        "bloc1",
-        "S1",
-        "pace-only"
-      ],
-      "duration_sec": 1950,
-      "distance_m": 5000,
-      "zwo_file": null,
-      "steps": [
-        {
-          "section": "warmup",
-          "name": "Mise en route",
-          "duration_sec": null,
-          "distance_m": 1000,
-          "note": "",
-          "pace_fast_sec": 385,
-          "pace_slow_sec": 405,
-          "pace_center_sec": 395
-        },
-        {
-          "section": "main",
-          "name": "Endurance très souple",
-          "duration_sec": null,
-          "distance_m": 3000,
-          "note": "",
-          "pace_fast_sec": 375,
-          "pace_slow_sec": 395,
-          "pace_center_sec": 385
-        },
-        {
-          "section": "cooldown",
-          "name": "Fin douce",
-          "duration_sec": null,
-          "distance_m": 1000,
-          "note": "",
-          "pace_fast_sec": 390,
-          "pace_slow_sec": 410,
-          "pace_center_sec": 400
-        }
-      ]
-    },
-    {
-      "id": "w-11-2026-12-28-B1-S2_RENFO1_Haut_du_cor",
+      "id": "w-09-2026-12-28-B1-S2_RENFO1_Haut_du_cor",
       "default_date": "2026-12-28",
       "default_done": false,
       "name": "B1-S2 RENFO1 — Haut du corps Natation, Épaules & Gainage (1h)",
@@ -879,7 +778,7 @@
       ]
     },
     {
-      "id": "w-12-2026-12-29-B1-S2_HT1_Tempo_controle",
+      "id": "w-10-2026-12-29-B1-S2_HT1_Tempo_controle",
       "default_date": "2026-12-29",
       "default_done": false,
       "name": "B1-S2 HT1 — Tempo contrôlé 3x8 min (1h)",
@@ -960,7 +859,7 @@
       ]
     },
     {
-      "id": "w-13-2026-12-30-B1-S2_CAP1_Endurance_fon",
+      "id": "w-11-2026-12-30-B1-S2_CAP1_Endurance_fon",
       "default_date": "2026-12-30",
       "default_done": false,
       "name": "B1-S2 CAP1 — Endurance fondamentale 6.0 km",
@@ -1009,7 +908,7 @@
       ]
     },
     {
-      "id": "w-14-2026-12-30-B1-S2_MER1_Eau_libre_tec",
+      "id": "w-12-2026-12-30-B1-S2_MER1_Eau_libre_tec",
       "default_date": "2026-12-30",
       "default_done": false,
       "name": "B1-S2 MER1 — Eau libre technique & glisse 25 min (~1 000 m)",
@@ -1064,7 +963,7 @@
       ]
     },
     {
-      "id": "w-15-2026-12-31-B1-S2_HT2_Endurance_Z2_c",
+      "id": "w-13-2026-12-31-B1-S2_HT2_Endurance_Z2_c",
       "default_date": "2026-12-31",
       "default_done": false,
       "name": "B1-S2 HT2 — Endurance Z2 continue (1h)",
@@ -1116,7 +1015,7 @@
       ]
     },
     {
-      "id": "w-16-2027-01-01-B1-S2_RENFO2_Force_Jambe",
+      "id": "w-14-2027-01-01-B1-S2_RENFO2_Force_Jambe",
       "default_date": "2027-01-01",
       "default_done": false,
       "name": "B1-S2 RENFO2 — Force Jambes Sausset, Pied & Gainage (1h)",
@@ -1178,7 +1077,7 @@
       ]
     },
     {
-      "id": "w-17-2027-01-01-B1-S2_MER2_Eau_libre_end",
+      "id": "w-15-2027-01-01-B1-S2_MER2_Eau_libre_end",
       "default_date": "2027-01-01",
       "default_done": false,
       "name": "B1-S2 MER2 — Eau libre endurance & appuis 30 min (~1 200 m)",
@@ -1233,7 +1132,7 @@
       ]
     },
     {
-      "id": "w-18-2027-01-02-B1-S2_HT3_Force_Cote_Ble",
+      "id": "w-16-2027-01-02-B1-S2_HT3_Force_Cote_Ble",
       "default_date": "2027-01-02",
       "default_done": false,
       "name": "B1-S2 HT3 — Force Côte Bleue 4x5 min (1h)",
@@ -1314,7 +1213,7 @@
       ]
     },
     {
-      "id": "w-19-2027-01-03-B1-S2_CAP2_Sortie_contin",
+      "id": "w-17-2027-01-03-B1-S2_CAP2_Sortie_contin",
       "default_date": "2027-01-03",
       "default_done": false,
       "name": "B1-S2 CAP2 — Sortie continue 7.5 km",
@@ -1363,7 +1262,7 @@
       ]
     },
     {
-      "id": "w-20-2027-01-04-B1-S3_RENFO1_Haut_du_cor",
+      "id": "w-18-2027-01-04-B1-S3_RENFO1_Haut_du_cor",
       "default_date": "2027-01-04",
       "default_done": false,
       "name": "B1-S3 RENFO1 — Haut du corps Natation, Épaules & Gainage (1h)",
@@ -1425,7 +1324,7 @@
       ]
     },
     {
-      "id": "w-21-2027-01-06-B1-S3_CAP1_Endurance_dou",
+      "id": "w-19-2027-01-06-B1-S3_CAP1_Endurance_dou",
       "default_date": "2027-01-06",
       "default_done": false,
       "name": "B1-S3 CAP1 — Endurance douce 6.0 km (J+2 don du sang)",
@@ -1474,7 +1373,7 @@
       ]
     },
     {
-      "id": "w-22-2027-01-06-B1-S3_MER1_Eau_libre_app",
+      "id": "w-20-2027-01-06-B1-S3_MER1_Eau_libre_app",
       "default_date": "2027-01-06",
       "default_done": false,
       "name": "B1-S3 MER1 — Eau libre appuis & orientation 25 min (~1 000 m)",
@@ -1529,7 +1428,7 @@
       ]
     },
     {
-      "id": "w-23-2027-01-07-B1-S3_HT2_Endurance_Z2_V",
+      "id": "w-21-2027-01-07-B1-S3_HT2_Endurance_Z2_V",
       "default_date": "2027-01-07",
       "default_done": false,
       "name": "B1-S3 HT2 — Endurance Z2 + Vélocité (1h)",
@@ -1599,7 +1498,7 @@
       ]
     },
     {
-      "id": "w-24-2027-01-08-B1-S3_RENFO2_Force_Jambe",
+      "id": "w-22-2027-01-08-B1-S3_RENFO2_Force_Jambe",
       "default_date": "2027-01-08",
       "default_done": false,
       "name": "B1-S3 RENFO2 — Force Jambes Sausset, Pied & Gainage (1h)",
@@ -1661,7 +1560,7 @@
       ]
     },
     {
-      "id": "w-25-2027-01-08-B1-S3_MER2_Eau_libre_all",
+      "id": "w-23-2027-01-08-B1-S3_MER2_Eau_libre_all",
       "default_date": "2027-01-08",
       "default_done": false,
       "name": "B1-S3 MER2 — Eau libre allure Sausset 35 min (~1 400 m)",
@@ -1717,7 +1616,7 @@
       ]
     },
     {
-      "id": "w-26-2027-01-09-B1-S3_HT3_Simulation_Cot",
+      "id": "w-24-2027-01-09-B1-S3_HT3_Simulation_Cot",
       "default_date": "2027-01-09",
       "default_done": false,
       "name": "B1-S3 HT3 — Simulation Côte principale Sausset (1h)",
@@ -1817,7 +1716,7 @@
       ]
     },
     {
-      "id": "w-27-2027-01-10-B1-S3_CAP2_Sortie_refere",
+      "id": "w-25-2027-01-10-B1-S3_CAP2_Sortie_refere",
       "default_date": "2027-01-10",
       "default_done": false,
       "name": "B1-S3 CAP2 — Sortie référence 8.0 km",
@@ -1866,7 +1765,7 @@
       ]
     },
     {
-      "id": "w-28-2027-01-11-B1-S4_RENFO1_Mobilite_Ep",
+      "id": "w-26-2027-01-11-B1-S4_RENFO1_Mobilite_Ep",
       "default_date": "2027-01-11",
       "default_done": false,
       "name": "B1-S4 RENFO1 — Mobilité Épaules, Gainage & Entretien léger (45 min)",
@@ -1928,7 +1827,7 @@
       ]
     },
     {
-      "id": "w-29-2027-01-12-B1-S4_HT1_Endurance_faci",
+      "id": "w-27-2027-01-12-B1-S4_HT1_Endurance_faci",
       "default_date": "2027-01-12",
       "default_done": false,
       "name": "B1-S4 HT1 — Endurance facile Z2 (50 min)",
@@ -1980,7 +1879,7 @@
       ]
     },
     {
-      "id": "w-30-2027-01-13-B1-S4_CAP1_Footing_recup",
+      "id": "w-28-2027-01-13-B1-S4_CAP1_Footing_recup",
       "default_date": "2027-01-13",
       "default_done": false,
       "name": "B1-S4 CAP1 — Footing récupération 5.5 km",
@@ -2030,7 +1929,7 @@
       ]
     },
     {
-      "id": "w-31-2027-01-13-B1-S4_MER1_Eau_libre_gli",
+      "id": "w-29-2027-01-13-B1-S4_MER1_Eau_libre_gli",
       "default_date": "2027-01-13",
       "default_done": false,
       "name": "B1-S4 MER1 — Eau libre glisse & relâchement 25 min (~1 000 m)",
@@ -2072,7 +1971,7 @@
       ]
     },
     {
-      "id": "w-32-2027-01-14-B1-S4_HT2_Rappels_Tempo_",
+      "id": "w-30-2027-01-14-B1-S4_HT2_Rappels_Tempo_",
       "default_date": "2027-01-14",
       "default_done": false,
       "name": "B1-S4 HT2 — Rappels Tempo légers 2x8 min (50 min)",
@@ -2142,7 +2041,7 @@
       ]
     },
     {
-      "id": "w-33-2027-01-15-B1-S4_RENFO2_Stabilite_P",
+      "id": "w-31-2027-01-15-B1-S4_RENFO2_Stabilite_P",
       "default_date": "2027-01-15",
       "default_done": false,
       "name": "B1-S4 RENFO2 — Stabilité Pied, Gainage & Mobilité hanches (45 min)",
@@ -2204,7 +2103,7 @@
       ]
     },
     {
-      "id": "w-34-2027-01-15-B1-S4_MER2_Eau_libre_sou",
+      "id": "w-32-2027-01-15-B1-S4_MER2_Eau_libre_sou",
       "default_date": "2027-01-15",
       "default_done": false,
       "name": "B1-S4 MER2 — Eau libre souple assimilation 25 min (~1 000 m)",
@@ -2246,7 +2145,7 @@
       ]
     },
     {
-      "id": "w-35-2027-01-16-B1-S4_HT3_Endurance_Z2_s",
+      "id": "w-33-2027-01-16-B1-S4_HT3_Endurance_Z2_s",
       "default_date": "2027-01-16",
       "default_done": false,
       "name": "B1-S4 HT3 — Endurance Z2 souple (55 min)",
@@ -2298,7 +2197,7 @@
       ]
     },
     {
-      "id": "w-36-2027-01-17-B1-S4_CAP2_Sortie_relach",
+      "id": "w-34-2027-01-17-B1-S4_CAP2_Sortie_relach",
       "default_date": "2027-01-17",
       "default_done": false,
       "name": "B1-S4 CAP2 — Sortie relâchée 6.5 km",
