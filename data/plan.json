@@ -674,7 +674,7 @@
     {
       "id": "w-08-2026-12-26-B1-S1_HT4_Endurance_Z2_s",
       "default_date": "2026-12-26",
-      "default_done": false,
+      "default_done": true,
       "default_skipped": false,
       "name": "B1-S1 HT4 — Endurance Z2 souple (50 min)",
       "discipline": "indoor_bike",
@@ -1029,126 +1029,7 @@
       ]
     },
     {
-      "id": "w-14-2027-01-01-B1-S2_RENFO2_Force_Jambe",
-      "default_date": "2027-01-01",
-      "default_done": false,
-      "default_skipped": false,
-      "name": "B1-S2 RENFO2 — Force Jambes Sausset, Pied & Gainage (1h)",
-      "discipline": "strength",
-      "platform": "home",
-      "description": "Force jambes avec tes 2 haltères 14 kg (bosses Côte Bleue + ischios/fessiers) et stabilité pied sans surcharge avant-pied. Déplaçable selon dispo du 1er janvier.",
-      "tags": [
-        "bloc1",
-        "S2",
-        "renfo",
-        "bas-corps"
-      ],
-      "duration_sec": 3600,
-      "distance_m": 0,
-      "zwo_file": null,
-      "steps": [
-        {
-          "section": "warmup",
-          "name": "Mobilité hanches + proprioception pied",
-          "duration_sec": 600,
-          "distance_m": null,
-          "note": "Équilibre unipodal yeux ouverts/fermés, gainage voûte plantaire doux"
-        },
-        {
-          "section": "main",
-          "name": "Circuit Force & Unilatéral",
-          "repeat": 4,
-          "steps": [
-            {
-              "section": "main",
-              "name": "",
-              "duration_sec": 300,
-              "distance_m": null,
-              "note": "Squat 2x14 kg (10-12), Fentes arrière 1x14 kg (10/jambe), Pont fessier unipodal (12/côté), Chaise murale 50s"
-            },
-            {
-              "section": "main",
-              "name": "",
-              "duration_sec": 120,
-              "distance_m": null,
-              "note": "Récupération + hydratation"
-            }
-          ]
-        },
-        {
-          "section": "main",
-          "name": "Ischios, fessiers & gainage dos",
-          "duration_sec": 840,
-          "distance_m": null,
-          "note": "Soulevé de terre jambes tendues 2x14 kg (3x12 — clé anti-brûlure quads vélo), Planche avec poids (3x1 min)"
-        },
-        {
-          "section": "cooldown",
-          "name": "Étirements doux & récupération pied",
-          "duration_sec": 480,
-          "distance_m": null,
-          "note": "Fessiers, ischios, mollets doux"
-        }
-      ]
-    },
-    {
-      "id": "w-15-2027-01-01-B1-S2_MER2_Eau_libre_end",
-      "default_date": "2027-01-01",
-      "default_done": false,
-      "default_skipped": false,
-      "name": "B1-S2 MER2 — Eau libre endurance & appuis 30 min (~1 200 m)",
-      "discipline": "open_water_swim",
-      "platform": "garmin",
-      "description": "CNM mer en semaine (5 mm + cagoule, sans gants). 100 % SANS PALMES : 4 blocs réguliers pour ancrer la cadence naturelle. Déplaçable selon météo ou dispo du 1er janvier.",
-      "tags": [
-        "bloc1",
-        "S2",
-        "eau-libre",
-        "sans-palmes"
-      ],
-      "duration_sec": 1800,
-      "distance_m": 0,
-      "zwo_file": null,
-      "steps": [
-        {
-          "section": "warmup",
-          "name": "Mise à l'eau & glisse",
-          "duration_sec": 360,
-          "distance_m": null,
-          "note": "Allongement maximal, expiration complète dans l'eau"
-        },
-        {
-          "section": "main",
-          "name": "4x4 min allure régulière sans palmes",
-          "repeat": 4,
-          "steps": [
-            {
-              "section": "main",
-              "name": "",
-              "duration_sec": 240,
-              "distance_m": null,
-              "note": "Allure endurance active sans palmes, coude haut en prise d'eau"
-            },
-            {
-              "section": "main",
-              "name": "",
-              "duration_sec": 60,
-              "distance_m": null,
-              "note": "Nage très calme + contrôle orientation"
-            }
-          ]
-        },
-        {
-          "section": "cooldown",
-          "name": "Retour plage souple",
-          "duration_sec": 240,
-          "distance_m": null,
-          "note": "Nage fluide, relâchement bras et nuque"
-        }
-      ]
-    },
-    {
-      "id": "w-16-2027-01-02-B1-S2_HT3_Force_Cote_Ble",
+      "id": "w-14-2027-01-02-B1-S2_HT3_Force_Cote_Ble",
       "default_date": "2027-01-02",
       "default_done": false,
       "default_skipped": false,
@@ -1230,7 +1111,7 @@
       ]
     },
     {
-      "id": "w-17-2027-01-03-B1-S2_CAP2_Sortie_contin",
+      "id": "w-15-2027-01-03-B1-S2_CAP2_Sortie_contin",
       "default_date": "2027-01-03",
       "default_done": false,
       "default_skipped": false,
@@ -1280,7 +1161,7 @@
       ]
     },
     {
-      "id": "w-18-2027-01-04-B1-S3_RENFO1_Haut_du_cor",
+      "id": "w-16-2027-01-04-B1-S3_RENFO1_Haut_du_cor",
       "default_date": "2027-01-04",
       "default_done": false,
       "default_skipped": false,
@@ -1343,7 +1224,7 @@
       ]
     },
     {
-      "id": "w-19-2027-01-06-B1-S3_CAP1_Endurance_dou",
+      "id": "w-17-2027-01-06-B1-S3_CAP1_Endurance_dou",
       "default_date": "2027-01-06",
       "default_done": false,
       "default_skipped": false,
@@ -1393,7 +1274,7 @@
       ]
     },
     {
-      "id": "w-20-2027-01-06-B1-S3_MER1_Eau_libre_app",
+      "id": "w-18-2027-01-06-B1-S3_MER1_Eau_libre_app",
       "default_date": "2027-01-06",
       "default_done": false,
       "default_skipped": false,
@@ -1449,7 +1330,7 @@
       ]
     },
     {
-      "id": "w-21-2027-01-07-B1-S3_HT2_Endurance_Z2_V",
+      "id": "w-19-2027-01-07-B1-S3_HT2_Endurance_Z2_V",
       "default_date": "2027-01-07",
       "default_done": false,
       "default_skipped": false,
@@ -1520,7 +1401,7 @@
       ]
     },
     {
-      "id": "w-22-2027-01-08-B1-S3_RENFO2_Force_Jambe",
+      "id": "w-20-2027-01-08-B1-S3_RENFO2_Force_Jambe",
       "default_date": "2027-01-08",
       "default_done": false,
       "default_skipped": false,
@@ -1583,7 +1464,7 @@
       ]
     },
     {
-      "id": "w-23-2027-01-08-B1-S3_MER2_Eau_libre_all",
+      "id": "w-21-2027-01-08-B1-S3_MER2_Eau_libre_all",
       "default_date": "2027-01-08",
       "default_done": false,
       "default_skipped": false,
@@ -1640,7 +1521,7 @@
       ]
     },
     {
-      "id": "w-24-2027-01-09-B1-S3_HT3_Simulation_Cot",
+      "id": "w-22-2027-01-09-B1-S3_HT3_Simulation_Cot",
       "default_date": "2027-01-09",
       "default_done": false,
       "default_skipped": false,
@@ -1741,7 +1622,7 @@
       ]
     },
     {
-      "id": "w-25-2027-01-10-B1-S3_CAP2_Sortie_refere",
+      "id": "w-23-2027-01-10-B1-S3_CAP2_Sortie_refere",
       "default_date": "2027-01-10",
       "default_done": false,
       "default_skipped": false,
@@ -1791,7 +1672,7 @@
       ]
     },
     {
-      "id": "w-26-2027-01-11-B1-S4_RENFO1_Mobilite_Ep",
+      "id": "w-24-2027-01-11-B1-S4_RENFO1_Mobilite_Ep",
       "default_date": "2027-01-11",
       "default_done": false,
       "default_skipped": false,
@@ -1854,7 +1735,7 @@
       ]
     },
     {
-      "id": "w-27-2027-01-12-B1-S4_HT1_Endurance_faci",
+      "id": "w-25-2027-01-12-B1-S4_HT1_Endurance_faci",
       "default_date": "2027-01-12",
       "default_done": false,
       "default_skipped": false,
@@ -1907,7 +1788,7 @@
       ]
     },
     {
-      "id": "w-28-2027-01-13-B1-S4_CAP1_Footing_recup",
+      "id": "w-26-2027-01-13-B1-S4_CAP1_Footing_recup",
       "default_date": "2027-01-13",
       "default_done": false,
       "default_skipped": false,
@@ -1958,7 +1839,7 @@
       ]
     },
     {
-      "id": "w-29-2027-01-13-B1-S4_MER1_Eau_libre_gli",
+      "id": "w-27-2027-01-13-B1-S4_MER1_Eau_libre_gli",
       "default_date": "2027-01-13",
       "default_done": false,
       "default_skipped": false,
@@ -2001,7 +1882,7 @@
       ]
     },
     {
-      "id": "w-30-2027-01-14-B1-S4_HT2_Rappels_Tempo_",
+      "id": "w-28-2027-01-14-B1-S4_HT2_Rappels_Tempo_",
       "default_date": "2027-01-14",
       "default_done": false,
       "default_skipped": false,
@@ -2072,7 +1953,7 @@
       ]
     },
     {
-      "id": "w-31-2027-01-15-B1-S4_RENFO2_Stabilite_P",
+      "id": "w-29-2027-01-15-B1-S4_RENFO2_Stabilite_P",
       "default_date": "2027-01-15",
       "default_done": false,
       "default_skipped": false,
@@ -2135,7 +2016,7 @@
       ]
     },
     {
-      "id": "w-32-2027-01-15-B1-S4_MER2_Eau_libre_sou",
+      "id": "w-30-2027-01-15-B1-S4_MER2_Eau_libre_sou",
       "default_date": "2027-01-15",
       "default_done": false,
       "default_skipped": false,
@@ -2178,7 +2059,7 @@
       ]
     },
     {
-      "id": "w-33-2027-01-16-B1-S4_HT3_Endurance_Z2_s",
+      "id": "w-31-2027-01-16-B1-S4_HT3_Endurance_Z2_s",
       "default_date": "2027-01-16",
       "default_done": false,
       "default_skipped": false,
@@ -2231,7 +2112,7 @@
       ]
     },
     {
-      "id": "w-34-2027-01-17-B1-S4_CAP2_Sortie_relach",
+      "id": "w-32-2027-01-17-B1-S4_CAP2_Sortie_relach",
       "default_date": "2027-01-17",
       "default_done": false,
       "default_skipped": false,
