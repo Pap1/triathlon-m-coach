@@ -729,12 +729,21 @@
   async function init() {
     loadState();
     bindEvents();
-    const res = await fetch("./data/plan.json", { cache: "no-cache" });
+    const res = await fetch("./data/plan.json?v=20261226103726", { cache: "no-store" });
     planData = await res.json();
     renderAll();
 
     if ("serviceWorker" in navigator && location.protocol === "https:") {
-      navigator.serviceWorker.register("./sw.js").catch(() => {});
+      let reloading = false;
+      navigator.serviceWorker.addEventListener("controllerchange", () => {
+        if (!reloading) {
+          reloading = true;
+          location.reload();
+        }
+      });
+      navigator.serviceWorker.register("./sw.js", { updateViaCache: "none" })
+        .then((reg) => reg.update())
+        .catch(() => {});
     }
   }
 

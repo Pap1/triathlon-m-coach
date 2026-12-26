@@ -1,10 +1,10 @@
-const CACHE_NAME = "tri-m-coach-v13";
+const CACHE_NAME = "tri-m-coach-20261226103726";
 const ASSETS = [
   "./",
   "./index.html",
-  "./styles.css",
-  "./app.js",
-  "./data/plan.json",
+  "./styles.css?v=20261226103726",
+  "./app.js?v=20261226103726",
+  "./data/plan.json?v=20261226103726",
   "./manifest.webmanifest",
   "./icon.svg"
 ];
@@ -26,7 +26,7 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
   event.respondWith(
-    fetch(event.request)
+    fetch(event.request, { cache: "no-store" })
       .then((res) => {
         const clone = res.clone();
         caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
