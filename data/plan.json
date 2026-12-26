@@ -618,7 +618,7 @@
     {
       "id": "w-07-2026-12-26-B1-S1_MER1_Eau_libre_san",
       "default_date": "2026-12-26",
-      "default_done": false,
+      "default_done": true,
       "default_skipped": false,
       "name": "B1-S1 MER1 — Eau libre sans palmes 25 min (~1 000 m)",
       "discipline": "open_water_swim",

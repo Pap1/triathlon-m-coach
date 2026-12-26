@@ -1,10 +1,10 @@
-const CACHE_NAME = "tri-m-coach-20261226103726";
+const CACHE_NAME = "tri-m-coach-20261226155743";
 const ASSETS = [
   "./",
   "./index.html",
-  "./styles.css?v=20261226103726",
-  "./app.js?v=20261226103726",
-  "./data/plan.json?v=20261226103726",
+  "./styles.css?v=20261226155743",
+  "./app.js?v=20261226155743",
+  "./data/plan.json?v=20261226155743",
   "./manifest.webmanifest",
   "./icon.svg"
 ];
