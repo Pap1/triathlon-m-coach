@@ -146,10 +146,11 @@
 
       <div class="sheet-section">
         <h3>Suivi &amp; ressenti</h3>
-        <label class="done-toggle">
-          <input type="checkbox" id="doneCheckbox" />
-          <span>Marquer cette séance comme réalisée</span>
-        </label>
+        <div class="status-segmented" id="statusSegmented" role="radiogroup" aria-label="Statut de la séance">
+          <button type="button" class="status-btn" data-status="todo">À faire</button>
+          <button type="button" class="status-btn status-btn-done" data-status="done">✓ Fait</button>
+          <button type="button" class="status-btn status-btn-skip" data-status="skipped">✕ Non fait</button>
+        </div>
         <textarea id="noteInput" rows="3" placeholder="Ex. Pied RAS, eau 13°C, dernier palier 195 W…"></textarea>
       </div>
     </div>

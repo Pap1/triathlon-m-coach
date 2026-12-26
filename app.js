@@ -85,7 +85,8 @@
         ...w,
         date: effDate,
         moved: effDate !== w.default_date,
-        done: ov.done !== undefined ? Boolean(ov.done) : Boolean(w.default_done),
+        done: ov.done !== undefined ? Boolean(ov.done) : (ov.skipped ? false : Boolean(w.default_done)),
+        skipped: ov.skipped !== undefined ? Boolean(ov.skipped) : (ov.done ? false : Boolean(w.default_skipped)),
         note: ov.note || "",
         reason: ov.reason || ""
       };
@@ -283,15 +284,17 @@
   }
 
   const DONE_STAMP_HTML = `<div class="done-stamp" aria-label="Séance réalisée"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>`;
+  const SKIP_STAMP_HTML = `<div class="skip-stamp" aria-label="Séance non faite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>`;
 
   function renderCompactCardHtml(w) {
     const kpi = (w.discipline === "run" && w.distance_m)
       ? `${(w.distance_m / 1000).toFixed(1)} km`
       : formatDuration(w.duration_sec);
     const movedMark = w.moved ? `<span class="tag-moved">↔</span>` : "";
-    const stamp = w.done ? DONE_STAMP_HTML : "";
+    const stamp = w.done ? DONE_STAMP_HTML : (w.skipped ? SKIP_STAMP_HTML : "");
+    const statusCls = w.done ? "is-done" : (w.skipped ? "is-skipped" : "");
     return `
-      <article class="card card-${esc(w.discipline)} ${w.done ? "is-done" : ""}" data-wid="${esc(w.id)}">
+      <article class="card card-${esc(w.discipline)} ${statusCls}" data-wid="${esc(w.id)}">
         <div class="card-top">
           <span class="badge badge-${esc(w.discipline)}">${esc(shortBadgeLabel(w))}</span>
           <div style="display:flex;align-items:center;gap:4px;">
@@ -315,10 +318,11 @@
     const noteHtml = w.note ? `<div class="card-note-preview">📝 ${esc(w.note)}</div>` : "";
     const seaDay = getSeaByDate().get(w.date);
     const cardSeaHtml = seaDay ? renderSeaPillHtml(seaDay, "card-sea") : "";
-    const stamp = w.done ? DONE_STAMP_HTML : "";
+    const stamp = w.done ? DONE_STAMP_HTML : (w.skipped ? SKIP_STAMP_HTML : "");
+    const statusCls = w.done ? "is-done" : (w.skipped ? "is-skipped" : "");
 
     return `
-      <article class="card card-${esc(w.discipline)} ${w.done ? "is-done" : ""}" data-wid="${esc(w.id)}">
+      <article class="card card-${esc(w.discipline)} ${statusCls}" data-wid="${esc(w.id)}">
         <div class="card-top">
           <div class="card-date-wrap">
             <span class="card-date">${esc(formatDateFr(w.date))}</span>
@@ -371,9 +375,13 @@
     document.getElementById("ftpBadge").textContent = `FTP ${ftp} W`;
 
     const doneCount = workouts.filter((w) => w.done).length;
+    const skippedCount = workouts.filter((w) => w.skipped).length;
     const movedCount = workouts.filter((w) => w.moved).length;
     document.getElementById("progressLabel").textContent = `${doneCount} / ${workouts.length} séances réalisées`;
-    document.getElementById("movedCountLabel").textContent = movedCount ? `${movedCount} déplacée(s)` : "";
+    const metaBits = [];
+    if (skippedCount) metaBits.push(`${skippedCount} non faite(s)`);
+    if (movedCount) metaBits.push(`${movedCount} déplacée(s)`);
+    document.getElementById("movedCountLabel").textContent = metaBits.join(" · ");
     document.getElementById("progressFill").style.width = `${Math.round((doneCount / Math.max(1, workouts.length)) * 100)}%`;
 
     const seaByDate = getSeaByDate();
@@ -537,7 +545,10 @@
     }
 
     document.getElementById("moveDateInput").value = w.date;
-    document.getElementById("doneCheckbox").checked = w.done;
+    const curStatus = w.done ? "done" : (w.skipped ? "skipped" : "todo");
+    document.querySelectorAll("#statusSegmented .status-btn").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.status === curStatus);
+    });
     document.getElementById("noteInput").value = w.note;
 
     document.querySelectorAll(".reason-pill").forEach((btn) => {
@@ -637,9 +648,18 @@
       });
     });
 
-    document.getElementById("doneCheckbox").addEventListener("change", (e) => {
-      if (!activeWorkoutId) return;
-      updateOverride(activeWorkoutId, { done: e.target.checked });
+    document.querySelectorAll("#statusSegmented .status-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (!activeWorkoutId) return;
+        const st = btn.dataset.status;
+        updateOverride(activeWorkoutId, {
+          done: st === "done",
+          skipped: st === "skipped"
+        });
+        document.querySelectorAll("#statusSegmented .status-btn").forEach((b) => {
+          b.classList.toggle("active", b === btn);
+        });
+      });
     });
 
     document.getElementById("noteInput").addEventListener("input", (e) => {
@@ -665,7 +685,7 @@
     });
 
     document.getElementById("copyChangesBtn").addEventListener("click", async () => {
-      const moved = getEffectiveWorkouts().filter((w) => w.moved || w.done || w.note);
+      const moved = getEffectiveWorkouts().filter((w) => w.moved || w.done || w.skipped || w.note);
       const lines = [`Suivi Triathlon M (FTP ${getFtp()} W) :`];
       if (!moved.length) {
         lines.push("Aucune modification par rapport au planning d'origine.");
@@ -674,6 +694,7 @@
           const parts = [`- ${w.name}`];
           if (w.moved) parts.push(`déplacée du ${w.default_date} au ${w.date}` + (w.reason ? ` (${w.reason})` : ""));
           if (w.done) parts.push("[FAIT]");
+          if (w.skipped) parts.push("[NON FAIT]");
           if (w.note) parts.push(`Note : ${w.note}`);
           lines.push(parts.join(" · "));
         });
