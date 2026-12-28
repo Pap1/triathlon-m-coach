@@ -762,7 +762,7 @@
   async function init() {
     loadState();
     bindEvents();
-    const res = await fetch("./data/plan.json?v=20261228124000", { cache: "no-store" });
+    const res = await fetch("./data/plan.json?v=20261228124441", { cache: "no-store" });
     planData = await res.json();
     renderAll();
     requestAnimationFrame(() => {
