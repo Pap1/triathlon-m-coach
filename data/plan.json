@@ -4,7 +4,7 @@
   "race_date": "2027-05-08",
   "default_ftp_w": 165,
   "pace_tolerance_sec": 10,
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-28",
   "sea_weather": {
     "updated_at": "2026-12-22 18:19",
     "spot": "CNM — Pointe du Rocher (Nord Catalans, Marseille)",
@@ -870,57 +870,7 @@
       ]
     },
     {
-      "id": "w-11-2026-12-30-B1-S2_CAP1_Endurance_fon",
-      "default_date": "2026-12-30",
-      "default_done": false,
-      "default_skipped": false,
-      "name": "B1-S2 CAP1 — Endurance fondamentale 6.0 km",
-      "discipline": "run",
-      "platform": "garmin",
-      "description": "Sortie facile à l'allure seule (±10 s/km). Zéro forçage sur l'avant-pied.",
-      "tags": [
-        "bloc1",
-        "S2",
-        "pace-only"
-      ],
-      "duration_sec": 2330,
-      "distance_m": 6000,
-      "zwo_file": null,
-      "steps": [
-        {
-          "section": "warmup",
-          "name": "Mise en route",
-          "duration_sec": null,
-          "distance_m": 1000,
-          "note": "",
-          "pace_fast_sec": 385,
-          "pace_slow_sec": 405,
-          "pace_center_sec": 395
-        },
-        {
-          "section": "main",
-          "name": "Endurance régulière",
-          "duration_sec": null,
-          "distance_m": 4000,
-          "note": "",
-          "pace_fast_sec": 375,
-          "pace_slow_sec": 395,
-          "pace_center_sec": 385
-        },
-        {
-          "section": "cooldown",
-          "name": "Retour au calme",
-          "duration_sec": null,
-          "distance_m": 1000,
-          "note": "",
-          "pace_fast_sec": 385,
-          "pace_slow_sec": 405,
-          "pace_center_sec": 395
-        }
-      ]
-    },
-    {
-      "id": "w-12-2026-12-30-B1-S2_MER1_Eau_libre_tec",
+      "id": "w-11-2026-12-30-B1-S2_MER1_Eau_libre_tec",
       "default_date": "2026-12-30",
       "default_done": false,
       "default_skipped": false,
@@ -976,7 +926,7 @@
       ]
     },
     {
-      "id": "w-13-2026-12-31-B1-S2_HT2_Endurance_Z2_c",
+      "id": "w-12-2026-12-31-B1-S2_HT2_Endurance_Z2_c",
       "default_date": "2026-12-31",
       "default_done": false,
       "default_skipped": false,
@@ -1029,7 +979,7 @@
       ]
     },
     {
-      "id": "w-14-2027-01-02-B1-S2_HT3_Force_Cote_Ble",
+      "id": "w-13-2027-01-02-B1-S2_HT3_Force_Cote_Ble",
       "default_date": "2027-01-02",
       "default_done": false,
       "default_skipped": false,
@@ -1111,57 +1061,7 @@
       ]
     },
     {
-      "id": "w-15-2027-01-03-B1-S2_CAP2_Sortie_contin",
-      "default_date": "2027-01-03",
-      "default_done": false,
-      "default_skipped": false,
-      "name": "B1-S2 CAP2 — Sortie continue 7.5 km",
-      "discipline": "run",
-      "platform": "garmin",
-      "description": "Progression douce (+8 % hebdo vs S1). Allure régulière sur parcours souple.",
-      "tags": [
-        "bloc1",
-        "S2",
-        "pace-only"
-      ],
-      "duration_sec": 2880,
-      "distance_m": 7500,
-      "zwo_file": null,
-      "steps": [
-        {
-          "section": "warmup",
-          "name": "Mise en route",
-          "duration_sec": null,
-          "distance_m": 1500,
-          "note": "",
-          "pace_fast_sec": 380,
-          "pace_slow_sec": 400,
-          "pace_center_sec": 390
-        },
-        {
-          "section": "main",
-          "name": "Allure endurance active",
-          "duration_sec": null,
-          "distance_m": 5000,
-          "note": "",
-          "pace_fast_sec": 370,
-          "pace_slow_sec": 390,
-          "pace_center_sec": 380
-        },
-        {
-          "section": "cooldown",
-          "name": "Fin douce",
-          "duration_sec": null,
-          "distance_m": 1000,
-          "note": "",
-          "pace_fast_sec": 385,
-          "pace_slow_sec": 405,
-          "pace_center_sec": 395
-        }
-      ]
-    },
-    {
-      "id": "w-16-2027-01-04-B1-S3_RENFO1_Haut_du_cor",
+      "id": "w-14-2027-01-04-B1-S3_RENFO1_Haut_du_cor",
       "default_date": "2027-01-04",
       "default_done": false,
       "default_skipped": false,
@@ -1224,7 +1124,7 @@
       ]
     },
     {
-      "id": "w-17-2027-01-06-B1-S3_CAP1_Endurance_dou",
+      "id": "w-15-2027-01-06-B1-S3_CAP1_Endurance_dou",
       "default_date": "2027-01-06",
       "default_done": false,
       "default_skipped": false,
@@ -1274,7 +1174,7 @@
       ]
     },
     {
-      "id": "w-18-2027-01-06-B1-S3_MER1_Eau_libre_app",
+      "id": "w-16-2027-01-06-B1-S3_MER1_Eau_libre_app",
       "default_date": "2027-01-06",
       "default_done": false,
       "default_skipped": false,
@@ -1330,7 +1230,7 @@
       ]
     },
     {
-      "id": "w-19-2027-01-07-B1-S3_HT2_Endurance_Z2_V",
+      "id": "w-17-2027-01-07-B1-S3_HT2_Endurance_Z2_V",
       "default_date": "2027-01-07",
       "default_done": false,
       "default_skipped": false,
@@ -1401,7 +1301,7 @@
       ]
     },
     {
-      "id": "w-20-2027-01-08-B1-S3_RENFO2_Force_Jambe",
+      "id": "w-18-2027-01-08-B1-S3_RENFO2_Force_Jambe",
       "default_date": "2027-01-08",
       "default_done": false,
       "default_skipped": false,
@@ -1464,7 +1364,7 @@
       ]
     },
     {
-      "id": "w-21-2027-01-08-B1-S3_MER2_Eau_libre_all",
+      "id": "w-19-2027-01-08-B1-S3_MER2_Eau_libre_all",
       "default_date": "2027-01-08",
       "default_done": false,
       "default_skipped": false,
@@ -1521,7 +1421,7 @@
       ]
     },
     {
-      "id": "w-22-2027-01-09-B1-S3_HT3_Simulation_Cot",
+      "id": "w-20-2027-01-09-B1-S3_HT3_Simulation_Cot",
       "default_date": "2027-01-09",
       "default_done": false,
       "default_skipped": false,
@@ -1622,7 +1522,7 @@
       ]
     },
     {
-      "id": "w-23-2027-01-10-B1-S3_CAP2_Sortie_refere",
+      "id": "w-21-2027-01-10-B1-S3_CAP2_Sortie_refere",
       "default_date": "2027-01-10",
       "default_done": false,
       "default_skipped": false,
@@ -1672,7 +1572,7 @@
       ]
     },
     {
-      "id": "w-24-2027-01-11-B1-S4_RENFO1_Mobilite_Ep",
+      "id": "w-22-2027-01-11-B1-S4_RENFO1_Mobilite_Ep",
       "default_date": "2027-01-11",
       "default_done": false,
       "default_skipped": false,
@@ -1735,7 +1635,7 @@
       ]
     },
     {
-      "id": "w-25-2027-01-12-B1-S4_HT1_Endurance_faci",
+      "id": "w-23-2027-01-12-B1-S4_HT1_Endurance_faci",
       "default_date": "2027-01-12",
       "default_done": false,
       "default_skipped": false,
@@ -1788,7 +1688,7 @@
       ]
     },
     {
-      "id": "w-26-2027-01-13-B1-S4_CAP1_Footing_recup",
+      "id": "w-24-2027-01-13-B1-S4_CAP1_Footing_recup",
       "default_date": "2027-01-13",
       "default_done": false,
       "default_skipped": false,
@@ -1839,7 +1739,7 @@
       ]
     },
     {
-      "id": "w-27-2027-01-13-B1-S4_MER1_Eau_libre_gli",
+      "id": "w-25-2027-01-13-B1-S4_MER1_Eau_libre_gli",
       "default_date": "2027-01-13",
       "default_done": false,
       "default_skipped": false,
@@ -1882,7 +1782,7 @@
       ]
     },
     {
-      "id": "w-28-2027-01-14-B1-S4_HT2_Rappels_Tempo_",
+      "id": "w-26-2027-01-14-B1-S4_HT2_Rappels_Tempo_",
       "default_date": "2027-01-14",
       "default_done": false,
       "default_skipped": false,
@@ -1953,7 +1853,7 @@
       ]
     },
     {
-      "id": "w-29-2027-01-15-B1-S4_RENFO2_Stabilite_P",
+      "id": "w-27-2027-01-15-B1-S4_RENFO2_Stabilite_P",
       "default_date": "2027-01-15",
       "default_done": false,
       "default_skipped": false,
@@ -2016,7 +1916,7 @@
       ]
     },
     {
-      "id": "w-30-2027-01-15-B1-S4_MER2_Eau_libre_sou",
+      "id": "w-28-2027-01-15-B1-S4_MER2_Eau_libre_sou",
       "default_date": "2027-01-15",
       "default_done": false,
       "default_skipped": false,
@@ -2059,7 +1959,7 @@
       ]
     },
     {
-      "id": "w-31-2027-01-16-B1-S4_HT3_Endurance_Z2_s",
+      "id": "w-29-2027-01-16-B1-S4_HT3_Endurance_Z2_s",
       "default_date": "2027-01-16",
       "default_done": false,
       "default_skipped": false,
@@ -2112,7 +2012,7 @@
       ]
     },
     {
-      "id": "w-32-2027-01-17-B1-S4_CAP2_Sortie_relach",
+      "id": "w-30-2027-01-17-B1-S4_CAP2_Sortie_relach",
       "default_date": "2027-01-17",
       "default_done": false,
       "default_skipped": false,
