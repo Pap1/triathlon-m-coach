@@ -788,9 +788,9 @@
       ]
     },
     {
-      "id": "w-10-2026-12-29-B1-S2_HT1_Tempo_controle",
-      "default_date": "2026-12-29",
-      "default_done": false,
+      "id": "w-10-2026-12-28-B1-S2_HT1_Tempo_controle",
+      "default_date": "2026-12-28",
+      "default_done": true,
       "default_skipped": false,
       "name": "B1-S2 HT1 — Tempo contrôlé 3x8 min (1h)",
       "discipline": "indoor_bike",
@@ -803,7 +803,7 @@
       ],
       "duration_sec": 3600,
       "distance_m": 0,
-      "zwo_file": "2026-12-29_B1-S2_HT1_Tempo_controle_3x8_min_1h.zwo",
+      "zwo_file": "2026-12-28_B1-S2_HT1_Tempo_controle_3x8_min_1h.zwo",
       "steps": [
         {
           "section": "warmup",
