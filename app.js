@@ -396,6 +396,7 @@
     }
 
     const sortedMondays = Array.from(groups.keys()).sort();
+    const currentMondayIso = getMondayIso(todayIso);
     const firstIsOpening = sortedMondays.length > 0 && parseIsoDate(groups.get(sortedMondays[0])[0].date).getDay() >= 5;
 
     let weeksHtml = "";
@@ -457,17 +458,20 @@
             seaHtml = `<div class="day-sea day-sea-placeholder">${phLabel}</div>`;
           }
         }
+        const isToday = curIso === todayIso;
+        const todayPill = isToday ? `<span class="today-tag">Aujourd'hui</span>` : "";
         colsHtml += `
-          <div class="day-col ${isEmpty ? "is-empty" : ""}">
-            <div class="day-col-head">${esc(formatDateFr(curIso))}</div>
+          <div class="day-col ${isEmpty ? "is-empty" : ""} ${isToday ? "is-today" : ""}" data-date="${curIso}">
+            <div class="day-col-head"><span>${esc(formatDateFr(curIso))}</span>${todayPill}</div>
             ${seaHtml}
             ${isEmpty ? `<div class="day-rest">Repos</div>` : dayItems.map(renderCompactCardHtml).join("")}
           </div>
         `;
       }
 
+      const isCurrentWeek = mon === currentMondayIso;
       weeksHtml += `
-        <section class="week-block">
+        <section class="week-block" data-monday="${mon}" ${isCurrentWeek ? 'data-current-week="1"' : ""}>
           <div class="week-header">
             <div>
               <h2>${esc(title)}</h2>
@@ -726,12 +730,44 @@
     });
   }
 
+  function scrollToCurrentPosition() {
+    const todayIso = toIsoDate(new Date());
+    const currentMondayIso = getMondayIso(todayIso);
+    const isMobile = window.innerWidth < 1024;
+    let target = null;
+
+    if (isMobile) {
+      const dayCols = Array.from(document.querySelectorAll(".day-col[data-date]")).filter((el) => el.offsetParent !== null);
+      target = dayCols.find((el) => el.dataset.date === todayIso)
+        || dayCols.find((el) => el.dataset.date > todayIso)
+        || dayCols[dayCols.length - 1]
+        || null;
+    }
+
+    if (!target) {
+      const weeks = Array.from(document.querySelectorAll(".week-block[data-monday]"));
+      target = document.querySelector('.week-block[data-current-week="1"]')
+        || weeks.find((el) => el.dataset.monday >= currentMondayIso)
+        || weeks[weeks.length - 1]
+        || null;
+    }
+
+    if (!target) return;
+    const header = document.querySelector(".app-header");
+    const headerH = header ? header.getBoundingClientRect().height : 0;
+    const top = target.getBoundingClientRect().top + window.scrollY - headerH - 12;
+    window.scrollTo({ top: Math.max(0, top), behavior: "instant" });
+  }
+
   async function init() {
     loadState();
     bindEvents();
-    const res = await fetch("./data/plan.json?v=20261228110413", { cache: "no-store" });
+    const res = await fetch("./data/plan.json?v=20261228110722", { cache: "no-store" });
     planData = await res.json();
     renderAll();
+    requestAnimationFrame(() => {
+      requestAnimationFrame(scrollToCurrentPosition);
+    });
 
     if ("serviceWorker" in navigator && location.protocol === "https:") {
       let reloading = false;

@@ -411,6 +411,26 @@ h2 {
   border-radius: 999px;
 }
 
+.day-col.is-today .day-col-head {
+  color: #0f172a;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.today-tag {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0;
+  background: #0f172a;
+  color: #ffffff;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
 .badge {
   font-size: 11px;
   font-weight: 700;
