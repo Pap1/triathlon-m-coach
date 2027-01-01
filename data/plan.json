@@ -4,7 +4,7 @@
   "race_date": "2027-05-08",
   "default_ftp_w": 165,
   "pace_tolerance_sec": 10,
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "sea_weather": {
     "updated_at": "2026-12-31 18:16",
     "spot": "CNM — Pointe du Rocher (Nord Catalans, Marseille)",
@@ -1174,34 +1174,41 @@
       ]
     },
     {
-      "id": "w-16-2027-01-06-B1-S3_MER1_Eau_libre_app",
+      "id": "w-16-2027-01-06-B1-S3_PISC1_Piscine_50_m",
       "default_date": "2027-01-06",
       "default_done": false,
       "default_skipped": false,
-      "name": "B1-S3 MER1 — Eau libre appuis & orientation 25 min (~1 000 m)",
+      "name": "B1-S3 PISC1 — Piscine 50 m sans palmes (~1 200 m)",
       "discipline": "open_water_swim",
       "platform": "garmin",
-      "description": "CNM mer en semaine au calme (5 mm + cagoule, sans gants). 100 % SANS PALMES : repérage cap régulier et amplitude bras.",
+      "description": "Remplace la mer (météo agitée) — bassin 50 m, 100 % SANS PALMES, calibrée J+2 don du sang (endurance calme + glisse, zéro sprint).",
       "tags": [
         "bloc1",
         "S3",
-        "eau-libre",
+        "piscine-50m",
         "sans-palmes"
       ],
-      "duration_sec": 1500,
+      "duration_sec": 2130,
       "distance_m": 0,
       "zwo_file": null,
       "steps": [
         {
           "section": "warmup",
-          "name": "Mise en route souple",
-          "duration_sec": 300,
+          "name": "Échauffement 200 m (4x50 m)",
+          "duration_sec": 360,
           "distance_m": null,
-          "note": "Nage relâchée, acclimatation eau fraîche"
+          "note": "4x50 m crawl très souple (15 s repos au mur), expiration complète dans l'eau"
         },
         {
           "section": "main",
-          "name": "3x5 min appuis + repérage cap",
+          "name": "Éducatifs glisse 200 m (4x50 m)",
+          "duration_sec": 420,
+          "distance_m": null,
+          "note": "4x50 m (20 s repos) : 25 m rattrapé (un bras reste devant) + 25 m crawl normal bien allongé"
+        },
+        {
+          "section": "main",
+          "name": "Corps de séance 600 m (3x200 m)",
           "repeat": 3,
           "steps": [
             {
@@ -1209,23 +1216,23 @@
               "name": "",
               "duration_sec": 300,
               "distance_m": null,
-              "note": "Endurance fluide sans palmes, coup d'œil bouée tous les 6 coups de bras"
+              "note": "200 m (4 longueurs) allure calme régulière sans palmes, jambes relâchées"
             },
             {
               "section": "main",
               "name": "",
-              "duration_sec": 60,
+              "duration_sec": 30,
               "distance_m": null,
-              "note": "Récupération calme"
+              "note": "Repos au mur + respiration calme"
             }
           ]
         },
         {
           "section": "cooldown",
-          "name": "Retour plage souple",
-          "duration_sec": 120,
+          "name": "Retour au calme 200 m",
+          "duration_sec": 360,
           "distance_m": null,
-          "note": "Nage coulée avant sortie"
+          "note": "2x100 m très lent (dos ou crawl ultra-souple) pour relâcher les épaules"
         }
       ]
     },
