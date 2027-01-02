@@ -4,7 +4,7 @@
   "race_date": "2027-05-08",
   "default_ftp_w": 165,
   "pace_tolerance_sec": 10,
-  "generated_at": "2027-01-01",
+  "generated_at": "2027-01-02",
   "sea_weather": {
     "updated_at": "2026-12-31 18:16",
     "spot": "CNM — Pointe du Rocher (Nord Catalans, Marseille)",
@@ -727,7 +727,7 @@
     {
       "id": "w-09-2026-12-28-B1-S2_RENFO1_Haut_du_cor",
       "default_date": "2026-12-28",
-      "default_done": false,
+      "default_done": true,
       "default_skipped": false,
       "name": "B1-S2 RENFO1 — Haut du corps Natation, Épaules & Gainage (1h)",
       "discipline": "strength",
@@ -872,7 +872,7 @@
     {
       "id": "w-11-2026-12-30-B1-S2_MER1_Eau_libre_tec",
       "default_date": "2026-12-30",
-      "default_done": false,
+      "default_done": true,
       "default_skipped": false,
       "name": "B1-S2 MER1 — Eau libre technique & glisse 25 min (~1 000 m)",
       "discipline": "open_water_swim",
@@ -928,7 +928,7 @@
     {
       "id": "w-12-2026-12-31-B1-S2_HT2_Endurance_Z2_c",
       "default_date": "2026-12-31",
-      "default_done": false,
+      "default_done": true,
       "default_skipped": false,
       "name": "B1-S2 HT2 — Endurance Z2 continue (1h)",
       "discipline": "indoor_bike",
@@ -981,7 +981,7 @@
     {
       "id": "w-13-2027-01-02-B1-S2_HT3_Force_Cote_Ble",
       "default_date": "2027-01-02",
-      "default_done": false,
+      "default_done": true,
       "default_skipped": false,
       "name": "B1-S2 HT3 — Force Côte Bleue 4x5 min (1h)",
       "discipline": "indoor_bike",
